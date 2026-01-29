@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador de Examen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="numeroPregunta"></h2>
+
+<p id="textoPregunta"></p>
+
+<img id="imagenPregunta" style="max-width:100%; margin:15px 0; display:none;">
+
+<div id="tablaSiNo" style="display:none;"></div>
+
+<form id="opciones"></form>
+
+<br>
+
+<button onclick="verificarRespuesta()">Responder</button>
+<button onclick="siguientePregunta()">Siguiente</button>
+<button id="btnReiniciar" onclick="reiniciarExamen()" style="display:none;">
+    Repetir examen
+</button>
+
+<p id="resultado"></p>
+
+<script src="script.js"></script>
+</body>
+</html>

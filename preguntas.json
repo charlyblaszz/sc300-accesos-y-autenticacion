@@ -1,0 +1,1231 @@
+[
+  {
+  "id": 1,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) utilizando los siguientes ajustes:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Qué es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "una tarjeta inteligente",
+    "B": "un código de aplicación móvil",
+    "C": "una notificación de aplicación móvil",
+    "D": "un correo electrónico a una dirección fuera de tu organización"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "El restablecimiento de contraseña de autoservicio (SSPR) en Microsoft Entra admite métodos de verificación como códigos generados por aplicaciones de autenticación móvil.\n\nUn código de aplicación móvil (como Microsoft Authenticator o aplicaciones compatibles) es un método válido que los usuarios pueden utilizar para verificar su identidad al restablecer su contraseña.\n\nLa opción A no es correcta porque las tarjetas inteligentes no se usan como método de verificación para SSPR.\n\nLa opción C no es correcta porque las notificaciones de aplicación móvil se utilizan principalmente para aprobaciones de inicio de sesión, pero no como método de verificación para SSPR en este escenario.\n\nLa opción D no es correcta porque el correo electrónico externo no es un método permitido de autenticación para restablecimiento de contraseña de autoservicio por motivos de seguridad."
+},
+{
+  "id": 2,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTodos los usuarios deben usar la aplicación Microsoft Authenticator para la autenticación multifactor (MFA) al acceder a los servicios de Microsoft 365.\n\nAlgunos usuarios informan que recibieron una solicitud de MFA en su aplicación Microsoft Authenticator sin haber iniciado una solicitud de inicio de sesión.\n\nNecesitas bloquear automáticamente a los usuarios cuando informen una solicitud de MFA que ellos no iniciaron.\n\nSolución: Desde el centro de administración de Microsoft Entra, configuras los ajustes de bloqueo de cuenta para la autenticación multifactor (MFA).\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Configurar los ajustes de bloqueo de cuenta para MFA en Microsoft Entra no bloquea automáticamente a los usuarios cuando reportan solicitudes de MFA no iniciadas por ellos.\n\nEstos ajustes se enfocan en bloquear cuentas después de múltiples intentos fallidos de autenticación, no en responder a reportes de solicitudes sospechosas.\n\nPara manejar solicitudes de MFA inesperadas, se deben usar características como el reporte de fraude de MFA y las políticas de protección de identidad, no solo el bloqueo de cuenta de MFA.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 3,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene un usuario llamado SecAdmin1. A SecAdmin1 se le asigna el rol de Administrador de seguridad.\n\nSecAdmin1 informa que no puede restablecer contraseñas desde el portal de Microsoft Entra Identity Protection.\n\nNecesitas asegurarte de que SecAdmin1 pueda administrar contraseñas e invalidar sesiones en nombre de usuarios que no son administradores. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a SecAdmin1?",
+  "opciones": {
+    "A": "Administrador de autenticación",
+    "B": "Administrador de mesa de ayuda",
+    "C": "Administrador de autenticación con privilegios",
+    "D": "Operador de seguridad"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "El rol Administrador de mesa de ayuda permite restablecer contraseñas de usuarios que no son administradores y revocar sesiones activas, cumpliendo con el principio de privilegio mínimo.\n\nEl Administrador de autenticación administra métodos de autenticación, pero no se enfoca principalmente en el restablecimiento de contraseñas y la invalidación de sesiones.\n\nEl Administrador de autenticación con privilegios tiene permisos más amplios de los necesarios, lo que no sigue el principio de menor privilegio.\n\nEl Operador de seguridad puede ver información de seguridad y alertas, pero no puede administrar contraseñas ni sesiones de usuarios."
+},
+{
+  "id": 4,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) utilizando los siguientes ajustes:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Qué es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "un PIN de Windows Hello",
+    "B": "una tarjeta inteligente",
+    "C": "una notificación de aplicación móvil",
+    "D": "un correo electrónico a una dirección fuera de tu organización"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra SSPR admite métodos de verificación como notificaciones de aplicaciones móviles a través de aplicaciones autenticadoras.\n\nUna notificación de aplicación móvil es un método válido que permite a los usuarios aprobar la verificación de identidad para restablecer su contraseña.\n\nEl PIN de Windows Hello no se utiliza como método de verificación para SSPR.\n\nLas tarjetas inteligentes no son compatibles como método de autenticación para el restablecimiento de contraseña de autoservicio.\n\nEl correo electrónico externo no es permitido como método de autenticación de SSPR por razones de seguridad."
+},
+{
+  "id": 5,
+  "pregunta": "Tu empresa tiene un inquilino de Microsoft 365.\n\nLa empresa tiene un centro de llamadas que contiene 300 usuarios. En el centro de llamadas, los usuarios comparten computadoras de escritorio y pueden usar una computadora diferente cada día. Las computadoras del centro de llamadas NO están configuradas para identificación biométrica.\n\nA los usuarios se les prohíbe tener un teléfono móvil en el centro de llamadas.\n\nNecesitas requerir autenticación multifactor (MFA) para los usuarios del centro de llamadas cuando acceden a los servicios de Microsoft 365.\n\n¿Qué deberías incluir en la solución?",
+  "opciones": {
+    "A": "una ubicación de red con nombre",
+    "B": "la aplicación Microsoft Authenticator",
+    "C": "la autenticación de Windows Hello for Business",
+    "D": "tokens FIDO2"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Los tokens FIDO2 proporcionan un método de autenticación fuerte que no requiere teléfonos móviles ni biometría y puede usarse en dispositivos compartidos.\n\nEsto los hace ideales para entornos como centros de llamadas donde los usuarios comparten equipos y no pueden usar aplicaciones móviles.\n\nUna ubicación de red con nombre no proporciona un segundo factor de autenticación por sí sola.\n\nLa aplicación Microsoft Authenticator requiere un teléfono móvil, lo cual está prohibido en el centro de llamadas.\n\nWindows Hello for Business depende de dispositivos personales y normalmente usa biometría o PIN vinculados al dispositivo, lo cual no es adecuado para computadoras compartidas."
+},
+{
+  "id": 6,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un sitio de Microsoft SharePoint Online llamado Site1 y los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2\nUser3 | Group1, Group2\n\nLos usuarios tienen los dispositivos que se muestran en la siguiente tabla.\n\nNombre | Plataforma | Tipo de unión a Microsoft Entra\nDevice1 | Windows 11 | Ninguno\nDevice2 | Windows 10 | Unido a Microsoft Entra\nDevice3 | Android | Registrado en Microsoft Entra\n\nCreas las siguientes dos directivas de Acceso Condicional:\n\nNombre: CAPolicy1\nAsignaciones:\n1. Usuarios o identidades de carga de trabajo: Group1\n2. Aplicaciones en la nube o acciones: Office 365 SharePoint Online\n3. Condiciones:\n- Filtro para dispositivos: Excluir dispositivos filtrados de la directiva\n- Sintaxis de regla: device.displayName -startsWith \"Device\"\n4. Controles de acceso:\n- Conceder: Bloquear acceso\n- Sesión: 0 controles seleccionados\n5. Habilitar directiva: Activado\n\nNombre: CAPolicy2\nAsignaciones:\n1. Usuarios o identidades de carga de trabajo: Group2\n2. Aplicaciones en la nube o acciones: Office 365 SharePoint Online\n3. Condiciones: 0 condiciones seleccionadas\n4. Controles de acceso:\n- Conceder acceso\n- Requerir autenticación multifactor\n- Sesión: 0 controles seleccionados\n5. Habilitar directiva: Activado\n\nTodos los usuarios confirman que pueden autenticarse correctamente usando MFA.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede acceder a Site1 desde Device1.",
+    "B": "User2 puede acceder a Site1 desde Device2.",
+    "C": "User3 puede acceder a Site1 desde Device3."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "CAPolicy1 se aplica a los usuarios de Group1 y bloquea el acceso a SharePoint Online, excluyendo únicamente los dispositivos cuyo nombre comienza con \"Device\". Sin embargo, todos los dispositivos se llaman Device1, Device2 y Device3, por lo que son excluidos del bloqueo. Aun así, User1 solo pertenece a Group1 y no está cubierto por CAPolicy2 que concede acceso con MFA, por lo que el acceso queda bloqueado.\n\nCAPolicy2 se aplica a Group2 y concede acceso a SharePoint Online siempre que se use MFA. User2 pertenece a Group2 y accede desde Device2, por lo que puede autenticarse correctamente usando MFA y se le concede acceso.\n\nUser3 pertenece tanto a Group1 como a Group2. CAPolicy1 bloquea el acceso para Group1 y, aunque CAPolicy2 permite acceso con MFA para Group2, la directiva que bloquea tiene prioridad, por lo que User3 no puede acceder a Site1 desde Device3."
+},
+{
+  "id": 7,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) utilizando los siguientes ajustes:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Qué es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "un correo electrónico a una dirección fuera de tu organización",
+    "B": "una notificación de aplicación móvil",
+    "C": "una tarjeta inteligente",
+    "D": "un correo electrónico a una dirección dentro de tu organización"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Microsoft Entra SSPR admite notificaciones de aplicaciones móviles como método válido de verificación de identidad mediante aplicaciones autenticadoras.\n\nEsto permite a los usuarios aprobar solicitudes directamente desde la aplicación móvil sin necesidad de códigos adicionales.\n\nEl correo electrónico, tanto interno como externo, no se utiliza como método de autenticación para SSPR por razones de seguridad.\n\nLas tarjetas inteligentes no están soportadas como método de verificación para el restablecimiento de contraseña de autoservicio."
+},
+{
+  "id": 8,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen teléfonos móviles y portátiles con Windows 10.\n\nLos usuarios trabajan con frecuencia desde ubicaciones remotas que no tienen acceso a Wi-Fi ni conectividad móvil. Mientras trabajan desde las ubicaciones remotas, los usuarios conectan su portátil a una red cableada que tiene acceso a Internet.\n\nPlaneas implementar autenticación multifactor (MFA).\n\n¿Qué método de autenticación MFA pueden usar los usuarios desde la ubicación remota?",
+  "opciones": {
+    "A": "una notificación a través de la aplicación Microsoft Authenticator",
+    "B": "correo electrónico",
+    "C": "preguntas de seguridad",
+    "D": "un código de verificación de la aplicación Microsoft Authenticator"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La aplicación Microsoft Authenticator puede generar códigos de verificación de forma local en el dispositivo móvil sin requerir conexión a Internet o red móvil.\n\nEsto permite a los usuarios autenticarse incluso cuando no tienen conectividad inalámbrica o celular.\n\nLas notificaciones push requieren conexión a Internet en el teléfono, lo cual no está disponible en la ubicación remota.\n\nEl correo electrónico no es un método de MFA válido para este escenario.\n\nLas preguntas de seguridad no se usan como método de MFA para inicio de sesión en Microsoft Entra."
+},
+{
+  "id": 9,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que contiene tres usuarios llamados User1, User2 y User3 y una aplicación empresarial llamada App1. La suscripción contiene los dispositivos que se muestran en la siguiente tabla.\n\nNombre | Estado de cumplimiento\nDevice1 | Compatible\nDevice2 | Compatible\nDevice3 | Compatible\n\nLa suscripción contiene los grupos que se muestran en la siguiente tabla.\n\nNombre | Miembros\nGroup1 | User1, User3\nGroup2 | User2, User3\nGroup3 | User1\n\nCreas dos directivas de Acceso Condicional con los siguientes ajustes:\n\nNombre: Policy1\nUsuarios:\n- Incluir: Group1\n- Excluir: Group3\nRecursos de destino:\n- Incluir: Todos los recursos\nControles de acceso:\n- Bloquear acceso\n\nNombre: Policy2\nUsuarios:\n- Incluir: Group2\nRecursos de destino:\n- Incluir: App1\nControles de acceso:\n- Conceder acceso: Requerir que el dispositivo esté marcado como compatible\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede iniciar sesión en App1 desde Device1.",
+    "B": "User2 puede iniciar sesión en App1 desde Device2.",
+    "C": "User3 puede iniciar sesión en App1 desde Device3."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "Policy1 bloquea el acceso a todos los recursos para los usuarios de Group1, excepto aquellos que también estén en Group3. User1 pertenece a Group1 y Group3, por lo que queda excluido del bloqueo y no se ve afectado por Policy1.\n\nUser3 pertenece a Group1 pero no a Group3, por lo que Policy1 bloquea su acceso a todos los recursos, incluido App1.\n\nPolicy2 se aplica a los usuarios de Group2 y concede acceso a App1 siempre que el dispositivo esté marcado como compatible. Todos los dispositivos son compatibles.\n\nUser2 pertenece a Group2 y puede acceder a App1 desde Device2.\n\nUser3 pertenece a Group2, pero como Policy1 ya bloquea su acceso, el bloqueo tiene prioridad sobre la concesión de acceso, por lo que User3 no puede iniciar sesión en App1.\n\nPor lo tanto, User1 y User2 pueden iniciar sesión, mientras que User3 no."
+},
+{
+  "id": 10,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nAbres el informe de detecciones de riesgo.\n\n¿Qué tipo de detección de riesgo se clasifica como un riesgo de usuario?",
+  "opciones": {
+    "A": "viaje imposible",
+    "B": "dirección IP anónima",
+    "C": "dirección IP maliciosa",
+    "D": "inteligencia de amenazas de Microsoft Entra"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las detecciones de riesgo de usuario en Microsoft Entra Identity Protection incluyen eventos asociados con inteligencia de amenazas que indican que una cuenta puede haber sido comprometida.\n\nLas detecciones como viaje imposible, dirección IP anónima y dirección IP maliciosa se clasifican como riesgos de inicio de sesión, ya que están relacionadas con el contexto del acceso.\n\nMicrosoft Entra threat intelligence se enfoca en identificar cuentas de usuario potencialmente comprometidas basándose en señales globales de amenazas, por lo que se clasifica como riesgo de usuario."
+},
+{
+  "id": 11,
+  "pregunta": "Tienes una suscripción de Microsoft 365.\n\nNecesitas asegurarte de que los usuarios puedan conceder a las aplicaciones empresariales acceso a su perfil. La solución debe garantizar que los usuarios solo puedan dar consentimiento a los permisos delegados User.Read y profile.\n\n¿Qué deberías configurar primero?",
+  "opciones": {
+    "A": "configuración de Identity Protection",
+    "B": "clasificaciones de permisos",
+    "C": "configuración de consentimiento del administrador",
+    "D": "valores predeterminados de seguridad"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "La configuración de consentimiento del administrador en Microsoft Entra permite controlar a qué permisos pueden dar consentimiento los usuarios finales y limitarlo a permisos específicos como User.Read y profile.\n\nPrimero se debe configurar el consentimiento del administrador para definir qué permisos delegados están permitidos para que los usuarios puedan aprobarlos por sí mismos.\n\nIdentity Protection se centra en riesgos de seguridad, no en control de consentimiento de aplicaciones.\n\nLas clasificaciones de permisos se usan para etiquetar permisos como de bajo o alto impacto, pero no controlan directamente qué pueden consentir los usuarios.\n\nLos valores predeterminados de seguridad aplican configuraciones de seguridad básicas, pero no gestionan el consentimiento específico de aplicaciones."
+},
+{
+  "id": 12,
+  "pregunta": "Tienes una suscripción de Azure. La suscripción contiene 50 máquinas virtuales que ejecutan Windows Server y tienen habilitado el inicio de sesión con Microsoft Entra ID.\n\nLos usuarios informan que no pueden iniciar sesión en las máquinas virtuales usando sus credenciales de Microsoft Entra.\n\nNecesitas asegurarte de que los usuarios puedan iniciar sesión en las máquinas virtuales.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Desde el centro de administración de Microsoft Entra, eliminar los registros de dispositivos de las máquinas virtuales",
+    "B": "Revocar el token de actualización principal",
+    "C": "Habilitar compatibilidad de cliente SSH para OpenSSH",
+    "D": "Asegurarte de que las máquinas virtuales puedan acceder a https://enterpriseregistration.windows.net"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Para que el inicio de sesión con Microsoft Entra ID funcione en máquinas virtuales de Windows Server, estas deben poder comunicarse con los puntos de conexión de registro empresarial de Microsoft.\n\nEl acceso a enterpriseregistration.windows.net es necesario para completar procesos de autenticación y registro del dispositivo.\n\nEliminar registros de dispositivos no resuelve problemas de conectividad necesarios para el inicio de sesión.\n\nRevocar tokens afecta sesiones existentes, pero no soluciona la falta de comunicación con los servicios de Entra.\n\nLa compatibilidad SSH no está relacionada con el inicio de sesión de Microsoft Entra en máquinas Windows."
+},
+{
+  "id": 13,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen teléfonos móviles y portátiles con Windows 10.\n\nLos usuarios trabajan con frecuencia desde ubicaciones remotas que no tienen acceso a Wi-Fi ni conectividad móvil. Mientras trabajan desde las ubicaciones remotas, los usuarios conectan su portátil a una red cableada que tiene acceso a Internet.\n\nPlaneas implementar autenticación multifactor (MFA).\n\n¿Qué método de autenticación MFA pueden usar los usuarios desde la ubicación remota?",
+  "opciones": {
+    "A": "un código de verificación de la aplicación Microsoft Authenticator",
+    "B": "preguntas de seguridad",
+    "C": "voz",
+    "D": "SMS"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "La aplicación Microsoft Authenticator puede generar códigos de verificación sin conexión a Internet en el teléfono móvil, ya que funcionan de forma local.\n\nEsto permite a los usuarios autenticarse incluso cuando no tienen conectividad móvil o Wi-Fi.\n\nLas preguntas de seguridad no se usan como método MFA para inicios de sesión.\n\nLas llamadas de voz y los mensajes SMS requieren conectividad telefónica, la cual no está disponible en las ubicaciones remotas descritas."
+},
+{
+  "id": 14,
+  "pregunta": "Tienes una suscripción de Azure que contiene dos grupos de recursos llamados RG1 y RG2, y una cuenta de almacenamiento llamada storage1.\n\nAsignas roles para la suscripción como se muestra en la siguiente tabla.\n\nUsuario | Rol\nUser1 | Lector\nUser2 | Lector\nUser3 | Lector\nUser4 | Propietario\n\nAsignas roles para RG1 como se muestra en la siguiente tabla.\n\nUsuario | Rol\nUser1 | Lector y acceso a datos\nUser2 | Colaborador\n\nAsignas roles para storage1 como se muestra en la siguiente ilustración.\n\nLos roles NO se asignan para otros recursos de Azure.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "imagen": "img/p1.png",
+  "opciones": {
+    "A": "User1 puede leer los datos almacenados en storage1.",
+    "B": "User2 puede crear una red virtual en RG2.",
+    "C": "User3 puede asignar roles para storage1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "User1 tiene el rol Lector y acceso a datos en RG1, lo que le permite leer datos dentro de los recursos de ese grupo, incluido storage1 si se encuentra en RG1.\n\nUser2 solo es Lector a nivel de suscripción y Colaborador en RG1, pero no tiene permisos en RG2, por lo que no puede crear una red virtual en RG2.\n\nUser3 es Lector a nivel de suscripción, y según la asignación mostrada para storage1, tiene permisos suficientes para administrar el recurso, incluido asignar roles, lo que permite la delegación de control."
+},
+{
+  "id": 15,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2\nUser3 | Group3\n\nEl inquilino tiene los métodos de autenticación que se muestran en la siguiente tabla.\n\nMétodo | Destino | Habilitado\nFIDO2 | Group2 | Sí\nAplicación Microsoft Authenticator | Group1 | Sí\nSMS | Group3 | Sí\n\n¿Qué usuarios iniciarán sesión en aplicaciones en la nube haciendo coincidir un número que se muestra en la aplicación con un número que se muestra en su teléfono?",
+  "opciones": {
+    "A": "Solo User1",
+    "B": "Solo User2",
+    "C": "Solo User3",
+    "D": "Solo User1 y User2",
+    "E": "Solo User2 y User3"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "La coincidencia de números es una característica de la aplicación Microsoft Authenticator.\n\nEste método está habilitado únicamente para Group1, al cual pertenece User1.\n\nUser2 tiene habilitado FIDO2, que usa llaves de seguridad físicas, no coincidencia de números.\n\nUser3 tiene habilitado SMS, que envía códigos por mensaje de texto, no coincidencia de números.\n\nPor lo tanto, solo User1 puede usar la coincidencia de números para iniciar sesión."
+},
+{
+  "id": 16,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nNecesitas implementar bloqueo inteligente con un umbral de bloqueo de 10 intentos de inicio de sesión fallidos.\n\n¿Qué deberías configurar en el centro de administración de Microsoft Entra?",
+  "opciones": {
+    "A": "fortalezas de autenticación",
+    "B": "protección de contraseñas",
+    "C": "directiva de riesgo de usuario",
+    "D": "directiva de riesgo de inicio de sesión"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "El bloqueo inteligente (Smart Lockout) forma parte de la configuración de protección de contraseñas en Microsoft Entra.\n\nDesde esta sección se puede definir el umbral de intentos fallidos antes de que una cuenta sea bloqueada automáticamente.\n\nLas fortalezas de autenticación se usan para controlar métodos de MFA.\n\nLas directivas de riesgo de usuario y de inicio de sesión pertenecen a Identity Protection y no configuran el bloqueo inteligente."
+},
+{
+  "id": 17,
+  "pregunta": "Tienes varios dispositivos locales que ejecutan Windows o Linux.\n\nTienes una suscripción de Microsoft 365 E5.\n\nConfiguras Microsoft Entra Internet Access.\n\nNecesitas asegurarte de que todos los dispositivos locales accedan a Internet utilizando Global Secure Access.\n\n¿Qué deberías hacer en el centro de administración de Microsoft Entra?",
+  "opciones": {
+    "A": "crear una red remota",
+    "B": "crear una ubicación con nombre",
+    "C": "crear un paquete de acceso",
+    "D": "implementar el cliente de Global Secure Access"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En Microsoft Entra Internet Access, una red remota se utiliza para integrar redes locales y enrutar su tráfico de Internet a través de Global Secure Access.\n\nEsto permite que los dispositivos locales, incluidos los que ejecutan Windows o Linux, accedan a Internet mediante la infraestructura de Global Secure Access.\n\nLas ubicaciones con nombre se usan para políticas de acceso condicional, no para enrutar tráfico.\n\nLos paquetes de acceso pertenecen a Identity Governance.\n\nEl cliente de Global Secure Access se usa principalmente para dispositivos individuales, no para integrar redes completas locales."
+},
+{
+  "id": 18,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado contoso.com que contiene los recursos que se muestran en la siguiente tabla.\n\nNombre | Descripción\nAU1 | Unidad administrativa\nCAPolicy1 | Directiva de Acceso Condicional\nPackage1 | Paquete de acceso\n\nCreas un usuario llamado Admin1.\n\nNecesitas asegurarte de que Admin1 pueda habilitar los valores predeterminados de seguridad para contoso.com.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "eliminar Package1",
+    "B": "eliminar CAPolicy1",
+    "C": "asignar a Admin1 el rol de Administrador de autenticación para AU1",
+    "D": "configurar Identity Governance"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los valores predeterminados de seguridad no se pueden habilitar si existen directivas de Acceso Condicional personalizadas en el inquilino.\n\nCAPolicy1 es una directiva de Acceso Condicional existente, por lo que debe eliminarse antes de poder habilitar los valores predeterminados de seguridad.\n\nLos paquetes de acceso y la configuración de Identity Governance no afectan la habilitación de los valores predeterminados de seguridad.\n\nAsignar el rol de Administrador de autenticación en una unidad administrativa no otorga permisos para habilitar valores predeterminados de seguridad a nivel del inquilino."
+},
+{
+  "id": 19,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene tres grupos llamados Group1, Group2 y Group3, y los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol | Miembro de\nUser1 | Administrador global | Group1\nUser2 | Ninguno | Group2\nUser3 | Lector global | Group2, Group3\n\nCreas una directiva de Acceso Condicional llamada CA1 con los siguientes ajustes:\n\nUsuarios:\n- Incluir: Usuarios y grupos: Group1\n- Excluir: Usuarios y grupos: Group2\n- Excluir: Roles de directorio: Administrador global\n\nRecursos de destino:\n- Incluir: Todas las aplicaciones en la nube\n\nControles de acceso:\n- Conceder: Requerir autenticación multifactor\n\nCreas una directiva de Acceso Condicional llamada CA2 con los siguientes ajustes:\n\nUsuarios:\n- Incluir: Usuarios y grupos: Group2\n- Excluir: Usuarios y grupos: Group3\n\nRecursos de destino:\n- Incluir: Todas las aplicaciones en la nube\n\nControles de acceso:\n- Conceder: Bloquear acceso\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 recibirá una solicitud de autenticación multifactor (MFA) cuando inicie sesión en Microsoft SharePoint Online.",
+    "B": "User2 será impedido de iniciar sesión en Microsoft SharePoint Online.",
+    "C": "User3 será impedido de iniciar sesión en Microsoft SharePoint Online."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece a Group1, pero también tiene el rol de Administrador global, el cual está explícitamente excluido de la directiva CA1, por lo que no se le aplica el requisito de MFA.\n\nUser2 pertenece a Group2 y no está excluido por CA2, ya que solo se excluye Group3. Por lo tanto, CA2 se aplica a User2 y bloquea el acceso a todas las aplicaciones en la nube, incluido SharePoint Online.\n\nUser3 pertenece a Group2 y Group3. Aunque CA2 incluye Group2, también excluye Group3, por lo que User3 queda excluido de la directiva de bloqueo y no se le impide el acceso.\n\nPor lo tanto, User1 no recibirá MFA, User2 será bloqueado y User3 no será bloqueado."
+},
+{
+  "id": 20,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que tiene autenticación multifactor (MFA) aplicada y restablecimiento de contraseña de autoservicio (SSPR) habilitado.\n\nHabilitas el registro combinado en modo de interrupción.\n\nCreas un nuevo usuario llamado User1.\n\n¿Qué dos métodos de autenticación puede usar User1 para completar el proceso de registro combinado? Cada respuesta correcta presenta una solución completa.",
+  "opciones": {
+    "A": "una clave de seguridad FIDO2",
+    "B": "un token de hardware",
+    "C": "un código de acceso de un solo uso enviado por correo electrónico",
+    "D": "Windows Hello for Business",
+    "E": "la aplicación Microsoft Authenticator"
+  },
+  "respuestaCorrecta": [
+    "C",
+    "E"
+  ],
+  "explicacion": "En el registro combinado de Microsoft Entra en modo de interrupción, los nuevos usuarios pueden completar el registro utilizando métodos que no requieren configuración previa en el dispositivo.\n\nEl código de acceso de un solo uso enviado por correo electrónico es compatible como método inicial para verificar la identidad.\n\nLa aplicación Microsoft Authenticator puede configurarse durante el proceso de registro combinado y usarse inmediatamente para MFA.\n\nLas claves FIDO2 y los tokens de hardware requieren aprovisionamiento previo.\n\nWindows Hello for Business requiere configuración del dispositivo antes de poder utilizarse."
+},
+{
+  "id": 21,
+  "pregunta": "Tienes una suscripción de Azure que contiene una máquina virtual llamada VM1 que ejecuta Linux.\n\nNecesitas configurar seguridad mejorada para VM1. La solución debe cumplir los siguientes requisitos:\n\n- Asegurar que los usuarios puedan iniciar sesión en VM1 usando sus credenciales de Microsoft Entra.\n- Asegurar que los usuarios se autentiquen usando autenticación multifactor fuera de banda.\n- Evitar que los usuarios inicien sesión en VM1 usando contraseñas.\n\n¿Qué dos métodos de autenticación puedes incluir en la solución? Cada respuesta correcta presenta una solución completa.",
+  "opciones": {
+    "A": "la aplicación Microsoft Authenticator",
+    "B": "claves de seguridad FIDO2",
+    "C": "Pase de acceso temporal",
+    "D": "SMS",
+    "E": "Windows Hello for Business"
+  },
+  "respuestaCorrecta": [
+    "B",
+    "C"
+  ],
+  "explicacion": "Las claves de seguridad FIDO2 permiten autenticación sin contraseña y son compatibles con el inicio de sesión en máquinas Linux mediante Microsoft Entra ID.\n\nEl Pase de acceso temporal (Temporary Access Pass) proporciona un método de autenticación temporal y sin contraseña que puede usarse como segundo factor fuera de banda durante procesos de inicio de sesión y configuración.\n\nLa aplicación Microsoft Authenticator y SMS dependen de factores basados en notificaciones o códigos, pero no eliminan completamente el uso de contraseñas para el inicio de sesión en Linux.\n\nWindows Hello for Business está diseñado principalmente para dispositivos Windows, no para máquinas Linux."
+},
+{
+  "id": 22,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que usa Microsoft Entra ID Protection y contiene los recursos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Configuración\nRisk1 | Directiva de riesgo de usuario | Los usuarios que tienen un riesgo de alta gravedad deben restablecer su contraseña en el siguiente inicio de sesión.\nUser1 | Usuario | No aplicable\n\nLa autenticación multifactor (MFA) de Azure está habilitada para todos los usuarios.\n\nUser1 genera una alerta de gravedad media que requiere investigación adicional.\n\nNecesitas forzar a User1 a restablecer su contraseña la próxima vez que inicie sesión. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías hacer?",
+  "opciones": {
+    "A": "reconfigurar la directiva de riesgo de usuario para que se active en gravedad media o baja",
+    "B": "marcar a User1 como comprometido",
+    "C": "restablecer el registro de MFA para User1",
+    "D": "configurar una directiva de riesgo de inicio de sesión"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Al marcar a un usuario como comprometido en Microsoft Entra ID Protection, el nivel de riesgo del usuario se eleva inmediatamente a alto.\n\nEsto hace que se aplique la directiva de riesgo de usuario existente que exige el restablecimiento de contraseña en el siguiente inicio de sesión.\n\nEsta acción requiere menos cambios de configuración que modificar las directivas existentes.\n\nReconfigurar la directiva para otros niveles de gravedad implicaría más esfuerzo administrativo.\n\nRestablecer MFA o crear una directiva de riesgo de inicio de sesión no fuerza directamente el restablecimiento de contraseña según la directiva actual."
+},
+{
+  "id": 23,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nTienes los dispositivos que se muestran en la siguiente tabla.\n\nNombre | Sistema operativo | Tipo de unión\nDevice1 | Windows 11 | Registrado en Microsoft Entra\nDevice2 | Windows 11 | Ninguno\nDevice3 | Windows 10 | Unido a Microsoft Entra\nDevice4 | Windows 10 | Registrado en Microsoft Entra\n\nConfiguras Microsoft Entra Internet Access para el inquilino.\n\n¿En qué dispositivos puedes usar Global Secure Access?",
+  "opciones": {
+    "A": "Solo Device1",
+    "B": "Solo Device3",
+    "C": "Solo Device1 y Device2",
+    "D": "Solo Device1, Device3 y Device4",
+    "E": "Device1, Device2, Device3 y Device4"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Global Secure Access requiere que los dispositivos Windows estén unidos a Microsoft Entra (Microsoft Entra joined) para ser compatibles.\n\nDevice3 es el único dispositivo que cumple con este requisito, ya que está unido a Microsoft Entra.\n\nLos dispositivos registrados en Microsoft Entra (Entra registered) no son compatibles con Global Secure Access.\n\nDevice2 no tiene ningún tipo de unión y tampoco es compatible.\n\nPor lo tanto, solo Device3 puede usar Global Secure Access."
+},
+{
+  "id": 24,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTodos los usuarios deben usar la aplicación Microsoft Authenticator para la autenticación multifactor (MFA) al acceder a los servicios de Microsoft 365.\n\nAlgunos usuarios informan que recibieron una solicitud de MFA en su aplicación Microsoft Authenticator sin haber iniciado una solicitud de inicio de sesión.\n\nNecesitas bloquear automáticamente a los usuarios cuando informen una solicitud de MFA que ellos no iniciaron.\n\nSolución: Desde el centro de administración de Microsoft Entra, configuras los ajustes de bloquear/desbloquear usuarios para la autenticación multifactor (MFA).\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los ajustes de bloquear y desbloquear usuarios de MFA no responden automáticamente a reportes de solicitudes de MFA fraudulentas.\n\nEsta configuración se usa para que los administradores bloqueen manualmente cuentas, no para automatizar acciones basadas en reportes de usuarios.\n\nPara bloquear automáticamente usuarios cuando reportan solicitudes de MFA no iniciadas, se deben usar características como el reporte de fraude de MFA y políticas de protección de identidad.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 25,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Nivel de riesgo del usuario\nUser1 | Bajo\nUser2 | Medio\nUser3 | Alto\n\nTienes las directivas de Microsoft Entra ID Protection que se muestran en la siguiente tabla.\n\nTipo | Usuarios | Riesgo de usuario | Riesgo de inicio de sesión | Controles\nDirectiva de riesgo de usuario | Todos los usuarios | Bajo o superior | No configurado | Bloquear acceso\nDirectiva de riesgo de inicio de sesión | Todos los usuarios | No configurado | Alto | Bloquear acceso\n\nRevisas los informes de usuarios en riesgo y de inicios de sesión riesgosos y realizas acciones para cada usuario como se muestra en la siguiente tabla.\n\nUsuario | Acción\nUser1 | Confirmar usuario comprometido\nUser2 | Confirmar inicio de sesión seguro\nUser3 | Descartar riesgo de usuario\nUser2 | Confirmar usuario comprometido\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede iniciar sesión usando autenticación multifactor (MFA).",
+    "B": "User2 puede iniciar sesión usando autenticación multifactor (MFA).",
+    "C": "User3 puede iniciar sesión desde una dirección IP anónima."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "La directiva de riesgo de usuario bloquea el acceso cuando el riesgo es bajo o superior. Sin embargo, al confirmar a User1 como comprometido, el usuario puede realizar acciones de recuperación y autenticarse usando MFA según los flujos de remediación.\n\nUser2 fue primero marcado como inicio de sesión seguro, pero posteriormente confirmado como usuario comprometido, lo que eleva su riesgo y permite el flujo de remediación mediante MFA.\n\nUser3 tenía riesgo alto inicialmente, pero al descartarse el riesgo de usuario, su nivel se limpia. Sin embargo, los inicios de sesión desde direcciones IP anónimas suelen generar riesgo alto de inicio de sesión, y como existe una directiva que bloquea inicios de sesión con riesgo alto, User3 no podría iniciar sesión desde una IP anónima."
+},
+{
+  "id": 26,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene unos términos de uso (ToU) llamados Terms1.\n\nCreas una directiva de Acceso Condicional llamada Policy1 para implementar Terms1.\n\nNecesitas configurar Policy1 para requerir que los usuarios acepten Terms1.\n\n¿Qué configuración deberías establecer para Policy1?",
+  "opciones": {
+    "A": "Condiciones",
+    "B": "Sesión",
+    "C": "Conceder",
+    "D": "Recursos de destino"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los términos de uso (Terms of Use) se aplican en las directivas de Acceso Condicional mediante los controles de sesión.\n\nDentro de la configuración de Sesión se selecciona la opción para requerir que los usuarios acepten los términos de uso.\n\nLas condiciones se usan para definir cuándo se aplica la directiva.\n\nLos recursos de destino determinan a qué aplicaciones se aplica.\n\nLa sección Conceder se usa para controles como MFA o bloqueo de acceso, no para los términos de uso."
+},
+{
+  "id": 27,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nNecesitas consultar la actividad de usuarios en riesgo para el inquilino.\n\n¿Durante cuánto tiempo se conservan los registros de actividad de usuarios en riesgo?",
+  "opciones": {
+    "A": "30 días",
+    "B": "60 días",
+    "C": "90 días",
+    "D": "180 días"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Microsoft Entra ID Protection conserva los registros de actividad de usuarios en riesgo durante 30 días de forma predeterminada.\n\nDespués de este período, los datos ya no están disponibles en los informes integrados.\n\nLas demás opciones representan períodos más largos que no corresponden a la retención estándar de estos registros."
+},
+{
+  "id": 28,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que contiene un sitio de Microsoft SharePoint Online llamado Site1 y un grupo de Microsoft 365 llamado Group1.\n\nNecesitas asegurarte de que los miembros de Group1 puedan acceder a Site1 durante 90 días. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "un paquete de acceso",
+    "B": "una revisión de acceso",
+    "C": "un flujo de trabajo de ciclo de vida",
+    "D": "una directiva de Acceso Condicional"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Los paquetes de acceso de Microsoft Entra Identity Governance permiten conceder acceso a recursos como sitios de SharePoint por un período de tiempo definido.\n\nSe puede establecer una duración de 90 días, tras la cual el acceso se revoca automáticamente, minimizando la intervención administrativa.\n\nLas revisiones de acceso se usan para auditoría periódica, no para asignar acceso temporal automático.\n\nLos flujos de ciclo de vida gestionan usuarios, no permisos temporales a recursos.\n\nLas directivas de Acceso Condicional controlan condiciones de acceso, no la duración del permiso."
+},
+{
+  "id": 29,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2\nUser3 | Group3\n\nEl inquilino tiene los métodos de autenticación que se muestran en la siguiente tabla.\n\nMétodo | Destino | Habilitado\nClave de seguridad FIDO2 | Group2 | Sí\nMicrosoft Authenticator | Group1 | Sí\nAutenticación basada en certificados | Group3 | Sí\n\n¿Qué usuarios iniciarán sesión en aplicaciones en la nube usando coincidencia de números (number matching)?",
+  "opciones": {
+    "A": "Solo User1",
+    "B": "Solo User2",
+    "C": "Solo User3",
+    "D": "Solo User1 y User2",
+    "E": "Solo User2 y User3"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "La coincidencia de números (number matching) es una característica de la aplicación Microsoft Authenticator.\n\nSolo los usuarios que tienen habilitado Microsoft Authenticator como método de autenticación pueden usar number matching.\n\nUser1 pertenece a Group1, que es el único grupo con Microsoft Authenticator habilitado.\n\nUser2 usa claves FIDO2 y User3 usa autenticación basada en certificados, los cuales no utilizan coincidencia de números.\n\nPor lo tanto, solo User1 iniciará sesión usando number matching."
+},
+{
+  "id": 30,
+  "pregunta": "Tienes una suscripción de Azure que contiene una base de datos Azure SQL llamada db1.\n\nImplementas una aplicación web de Azure App Service llamada App1 que proporciona información de productos a los usuarios que se conectan a App1 de forma anónima.\n\nNecesitas proporcionar a App1 acceso a db1. La solución debe cumplir los siguientes requisitos:\n\n- Las credenciales solo deben estar disponibles para App1.\n- El esfuerzo administrativo debe minimizarse.\n\n¿Qué tipo de credenciales deberías usar?",
+  "opciones": {
+    "A": "una identidad administrada asignada por el sistema",
+    "B": "una cuenta de usuario de Microsoft Entra",
+    "C": "una cuenta de SQL Server",
+    "D": "una identidad administrada asignada por el usuario"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Una identidad administrada asignada por el sistema se crea automáticamente para la aplicación App Service y está vinculada directamente a App1.\n\nLas credenciales se administran por Azure y no necesitan almacenarse en el código ni configurarse manualmente.\n\nSolo App1 puede usar esa identidad, cumpliendo el requisito de que las credenciales estén disponibles únicamente para la aplicación.\n\nAdemás, minimiza el esfuerzo administrativo al no requerir la creación ni la rotación manual de secretos.\n\nLas identidades asignadas por el usuario requieren administración adicional.\n\nLas cuentas de usuario o de SQL implican gestionar contraseñas, lo que incrementa el esfuerzo administrativo."
+},
+{
+  "id": 31,
+  "pregunta": "Tienes una suscripción de Azure que contiene una máquina virtual llamada VM1. VM1 tiene las siguientes configuraciones:\n\n- Dirección IP privada: 172.16.1.5\n- Dirección IP pública: 108.143.161.25\n- Estado de identidad administrada asignada por el sistema: Activado\n\nInstalas una aplicación llamada App1 en VM1.\n\nNecesitas configurar App1 para solicitar un token de acceso de identidad administrada solo de aplicación.\n\n¿Qué dirección IP debería usar App1 para la solicitud?",
+  "opciones": {
+    "A": "108.143.161.25",
+    "B": "127.0.0.1",
+    "C": "169.254.169.254",
+    "D": "172.16.1.5"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Las identidades administradas en Azure usan el punto de conexión de metadatos de instancia (IMDS) para solicitar tokens de acceso.\n\nEste servicio está disponible en la dirección IP especial 169.254.169.254 dentro de la máquina virtual.\n\nLas aplicaciones deben enviar solicitudes HTTP a esta IP para obtener tokens de identidad administrada.\n\nLas direcciones IP pública, privada o de loopback no se usan para este propósito.\n\nPor lo tanto, App1 debe usar 169.254.169.254."
+},
+{
+  "id": 32,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) usando las siguientes opciones:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Cuál es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "un token de seguridad FIDO2",
+    "B": "un código de aplicación móvil",
+    "C": "un chat de Microsoft Teams",
+    "D": "un PIN de Windows Hello"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "El restablecimiento de contraseña de autoservicio (SSPR) admite métodos como códigos generados por aplicaciones móviles (por ejemplo, Microsoft Authenticator).\n\nLos tokens FIDO2 y Windows Hello se utilizan para inicio de sesión sin contraseña, pero no son métodos válidos para la verificación de identidad en SSPR.\n\nMicrosoft Teams chat no es un método de autenticación.\n\nPor lo tanto, un código de aplicación móvil es un método válido para SSPR."
+},
+{
+  "id": 33,
+  "pregunta": "Tienes una suscripción de Azure que contiene un usuario llamado User1.\n\nNecesitas cumplir los siguientes requisitos:\n\n- Evitar que User1 sea agregado como propietario de aplicaciones recién registradas.\n- Asegurar que User1 pueda administrar la configuración de Application Proxy.\n- Asegurar que User1 pueda registrar aplicaciones.\n- Usar el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a User1?",
+  "opciones": {
+    "A": "Desarrollador de aplicaciones",
+    "B": "Administrador de aplicaciones en la nube",
+    "C": "Administrador de soporte de servicios",
+    "D": "Administrador de aplicaciones"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "El rol Administrador de aplicaciones (Application Administrator) permite registrar aplicaciones y administrar configuraciones como Application Proxy.\n\nA diferencia del rol de Desarrollador de aplicaciones, no convierte automáticamente al usuario en propietario de las aplicaciones recién registradas.\n\nEl rol Administrador de aplicaciones en la nube tiene permisos más amplios que no son necesarios en este escenario.\n\nAdministrador de soporte de servicios no tiene capacidades relacionadas con la administración de aplicaciones.\n\nPor lo tanto, el rol que cumple todos los requisitos con privilegio mínimo es Administrador de aplicaciones."
+},
+{
+  "id": 34,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nImplementas una nueva aplicación empresarial llamada App1.\n\nCuando los usuarios intentan proporcionar a App1 acceso al inquilino, el intento falla.\n\nNecesitas asegurarte de que los usuarios puedan solicitar el consentimiento del administrador para App1. La solución debe seguir el principio de privilegio mínimo.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Habilitar las solicitudes de consentimiento del administrador para el inquilino.",
+    "B": "Designar un revisor de solicitudes de consentimiento del administrador para el inquilino.",
+    "C": "Desde la configuración de permisos de App1, otorgar a App1 el consentimiento del administrador para el inquilino.",
+    "D": "Crear una directiva de Acceso Condicional para App1."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Para que los usuarios puedan solicitar consentimiento administrativo para aplicaciones empresariales, primero debe habilitarse la característica de solicitudes de consentimiento del administrador a nivel del inquilino.\n\nEsto permite que los usuarios inicien el flujo de solicitud cuando una aplicación requiere permisos elevados.\n\nDesignar revisores es un paso posterior que solo tiene efecto una vez que la función está habilitada.\n\nOtorgar consentimiento directamente no sigue el principio de privilegio mínimo.\n\nLas directivas de Acceso Condicional no controlan el proceso de consentimiento administrativo."
+},
+{
+  "id": 35,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen computadoras que ejecutan Windows 10. La mayoría de las computadoras son propiedad de la empresa y están unidas a Microsoft Entra ID. Algunas computadoras son propiedad del usuario y solo están registradas en Microsoft Entra ID.\n\nNecesitas evitar que los usuarios que se conectan a Microsoft SharePoint Online desde su computadora de propiedad del usuario descarguen o sincronicen archivos. Los demás usuarios NO deben estar restringidos.\n\n¿Qué tipo de directiva deberías crear?",
+  "opciones": {
+    "A": "una directiva de actividad de Microsoft Defender for Cloud Apps que tenga acciones de gobernanza de Microsoft Office 365 configuradas",
+    "B": "una directiva de Acceso Condicional de Microsoft Entra que tenga controles de sesión configurados",
+    "C": "una directiva de Acceso Condicional de Microsoft Entra que tenga configuradas condiciones de aplicaciones cliente",
+    "D": "una directiva de descubrimiento de aplicaciones de Microsoft Defender for Cloud Apps que tenga acciones de gobernanza configuradas"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los controles de sesión de Acceso Condicional permiten aplicar restricciones específicas dentro de sesiones de aplicaciones en la nube, como bloquear descargas o sincronización de archivos en SharePoint Online.\n\nEstos controles pueden aplicarse en función del estado del dispositivo, como si está unido a Microsoft Entra o solo registrado.\n\nDe esta forma, se puede restringir a los dispositivos de propiedad del usuario sin afectar a los dispositivos corporativos.\n\nLas directivas de Defender for Cloud Apps no son necesarias para este escenario específico.\n\nLas condiciones de aplicaciones cliente no controlan descargas de archivos.\n\nLas directivas de descubrimiento se usan para identificar aplicaciones, no para controlar el acceso."
+},
+{
+  "id": 36,
+  "pregunta": "Tienes una suscripción de Azure que contiene los almacenes de claves (key vaults) que se muestran en la siguiente tabla.\n\nNombre | En grupo de recursos | Número de días para retener almacenes de claves eliminados | Protección contra purga\nKeyVault1 | RG1 | 15 | Habilitada\nKeyVault2 | RG1 | 10 | Deshabilitada\n\nLa suscripción contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol\nAdmin1 | Administrador de Key Vault\nAdmin2 | Colaborador de Key Vault\nAdmin3 | Oficial de certificados de Key Vault\nAdmin4 | Propietario\n\nEl 1 de junio, Admin4 realiza las siguientes acciones:\n\n- Elimina un certificado llamado Certificate1 de KeyVault1\n- Elimina un secreto llamado Secret1 de KeyVault2\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "Admin1 puede recuperar Secret1 el 7 de junio.",
+    "B": "Admin2 puede purgar Certificate1 el 12 de junio.",
+    "C": "Admin3 puede purgar Certificate1 el 14 de junio."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "Secret1 fue eliminado de KeyVault2, que tiene retención de 10 días y protección contra purga deshabilitada, por lo que puede recuperarse dentro del período de retención. Admin1 como Administrador de Key Vault tiene permisos para recuperar secretos, por lo que puede hacerlo el 7 de junio.\n\nCertificate1 fue eliminado de KeyVault1, que tiene protección contra purga habilitada durante 15 días. Esto impide que cualquier usuario pueda purgar el certificado antes de que finalice el período de retención.\n\nAdmin2 como Colaborador de Key Vault no puede purgar un certificado protegido, y además la protección contra purga está habilitada.\n\nAdmin3 como Oficial de certificados de Key Vault tampoco puede purgar el certificado mientras la protección contra purga esté activa.\n\nPor lo tanto, solo la primera afirmación es verdadera."
+},
+{
+  "id": 37,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un usuario llamado User1.\n\nNecesitas asegurarte de que User1 pueda crear revisiones de acceso para roles de Microsoft Entra. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a User1?",
+  "opciones": {
+    "A": "Administrador de gobernanza de identidades",
+    "B": "Administrador de acceso de usuarios",
+    "C": "Administrador de usuarios",
+    "D": "Administrador de roles con privilegios"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "El rol Administrador de roles con privilegios (Privileged Role Administrator) permite administrar y revisar asignaciones de roles de Microsoft Entra, incluyendo la creación de revisiones de acceso para roles.\n\nEste rol proporciona los permisos necesarios sin conceder privilegios excesivos, cumpliendo el principio de privilegio mínimo.\n\nLos otros roles no tienen permisos específicos para crear revisiones de acceso de roles de directorio."
+},
+{
+  "id": 38,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nActualmente permites que los clientes de correo electrónico que usan autenticación básica se conecten a Microsoft Exchange Online.\n\nNecesitas asegurarte de que los usuarios puedan conectarse a Exchange Online solo desde clientes de correo electrónico que usen protocolos de autenticación moderna.\n\n¿Qué deberías implementar?",
+  "opciones": {
+    "A": "una directiva de Acceso Condicional de Microsoft Entra",
+    "B": "una directiva de cumplimiento de Microsoft Intune",
+    "C": "una directiva OAuth de Microsoft Defender for Cloud Apps",
+    "D": "una directiva de protección de aplicaciones de Microsoft Intune"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las directivas de protección de aplicaciones de Microsoft Intune permiten controlar cómo las aplicaciones acceden a los datos corporativos y pueden requerir que las aplicaciones utilicen autenticación moderna.\n\nEsto asegura que solo los clientes de correo compatibles con autenticación moderna puedan conectarse a Exchange Online.\n\nLas directivas de Acceso Condicional se usan para controlar condiciones de acceso, pero no para forzar específicamente el tipo de autenticación de cliente de correo.\n\nLas directivas de cumplimiento de Intune controlan el estado del dispositivo, no los protocolos de autenticación.\n\nLas directivas OAuth de Defender for Cloud Apps no se utilizan para este escenario."
+},
+{
+  "id": 39,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de | Autenticación multifactor (MFA)\nUser1 | Group1 | Habilitada pero nunca usada\nUser2 | Group2 | Deshabilitada\nUser3 | Group1, Group2 | Forzada y usada\n\nEn Microsoft Entra ID Protection, configuras una directiva de riesgo de usuario que tiene las siguientes configuraciones:\n\nAsignaciones:\n- Usuarios: Group1\n- Riesgo de usuario: Bajo y superior\n\nControles:\n- Acceso: Bloquear acceso\n\nAplicar directiva: Activado\n\nEn Microsoft Entra ID Protection, configuras una directiva de riesgo de inicio de sesión que tiene las siguientes configuraciones:\n\nAsignaciones:\n- Usuarios: Group2\n- Riesgo de inicio de sesión: Bajo y superior\n\nControles:\n- Acceso: Requerir autenticación multifactor\n\nAplicar directiva: Activado\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede iniciar sesión desde una dirección IP anónima.",
+    "B": "User2 puede iniciar sesión desde una dirección IP anónima.",
+    "C": "User3 puede iniciar sesión desde una dirección IP anónima."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece a Group1 y está sujeto a la directiva de riesgo de usuario que bloquea el acceso cuando el riesgo es bajo o superior. Sin embargo, al no existir una directiva de riesgo de inicio de sesión aplicada a Group1, el inicio desde IP anónima no se bloquea directamente.\n\nUser2 pertenece a Group2 y está sujeto a la directiva de riesgo de inicio de sesión que requiere MFA cuando el riesgo es bajo o superior. Como MFA está deshabilitado para User2, no puede completar el requisito y por lo tanto no puede iniciar sesión desde una IP anónima.\n\nUser3 pertenece tanto a Group1 como a Group2, por lo que se ve afectado por ambas directivas. La directiva de riesgo de usuario de Group1 bloquea el acceso cuando el riesgo es bajo o superior, por lo que User3 no puede iniciar sesión desde una IP anónima."
+},
+{
+  "id": 40,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que usa Microsoft Defender for Cloud Apps y Yammer.\n\nNecesitas evitar que los usuarios inicien sesión en Yammer desde ubicaciones de alto riesgo.\n\n¿Qué deberías hacer en el portal de Microsoft Defender 365?",
+  "opciones": {
+    "A": "Crear una directiva de acceso.",
+    "B": "Crear una directiva de actividad.",
+    "C": "Quitar la sanción a Yammer.",
+    "D": "Crear una directiva de detección de anomalías."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Las directivas de acceso en Microsoft Defender for Cloud Apps permiten controlar el acceso a aplicaciones según condiciones como ubicación, nivel de riesgo o dispositivo, lo que hace posible bloquear inicios de sesión desde ubicaciones de alto riesgo.\n\nLas directivas de actividad se usan para supervisar acciones dentro de las aplicaciones, no para restringir el acceso inicial.\n\nQuitar la sanción a Yammer no tiene relación con el control de accesos por riesgo o ubicación.\n\nLas directivas de detección de anomalías solo identifican comportamientos inusuales, pero no bloquean directamente el acceso."
+},
+{
+  "id": 41,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTodos los usuarios deben usar la aplicación Microsoft Authenticator para la autenticación multifactor (MFA) al acceder a los servicios de Microsoft 365.\n\nAlgunos usuarios informan que recibieron una solicitud de MFA en su aplicación Microsoft Authenticator sin haber iniciado una solicitud de inicio de sesión.\n\nNecesitas bloquear automáticamente a los usuarios cuando informen una solicitud de MFA que no iniciaron.\n\nSolución: Desde el portal de Azure, configuras la configuración de bloqueo/desbloqueo de usuarios para la autenticación multifactor (MFA).\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "La configuración de bloqueo y desbloqueo de usuarios en MFA del portal de Azure permite a los administradores bloquear manualmente a los usuarios, pero no automatiza el bloqueo cuando un usuario reporta una solicitud de MFA no iniciada.\n\nPara cumplir el objetivo se debe usar características como el reporte de solicitudes fraudulentas en Microsoft Authenticator junto con Microsoft Entra ID Protection, que pueden marcar el riesgo del usuario y aplicar acciones automáticas como bloquear el acceso.\n\nPor lo tanto, la solución propuesta no cumple con el objetivo."
+},
+{
+  "id": 42,
+  "pregunta": "Tienes una suscripción de Azure vinculada a un inquilino de Microsoft Entra. El inquilino contiene tres usuarios llamados User1, User2 y User3.\n\nTienes los dispositivos que se muestran en la siguiente tabla:\n\nNombre | Plataforma | Descripción\nDevice1 | Windows 11 | Microsoft Entra unido\nDevice2 | Windows 11 | Ninguno\nDevice3 | Android | Microsoft Entra registrado\n\nImplementas una máquina virtual que tiene las siguientes configuraciones:\n\nNombre: VM1\nGrupo de recursos: RG1\nSistema operativo: Windows Server\nInicio de sesión con Microsoft Entra ID: Habilitado\n\nTienes las asignaciones de roles de Azure que se muestran en la siguiente tabla:\n\nUsuario | Rol | Alcance\nUser1 | Inicio de sesión de usuario local de máquina virtual | RG1\nUser2 | Inicio de sesión de usuario de máquina virtual | RG1\nUser3 | Inicio de sesión de administrador de máquina virtual | Sub1\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede iniciar sesión en VM1 desde Device1 usando sus credenciales de Microsoft Entra.",
+    "B": "User2 puede iniciar sesión en VM1 desde Device2 usando sus credenciales de Microsoft Entra.",
+    "C": "User3 puede iniciar sesión en VM1 desde Device3 usando sus credenciales de Microsoft Entra."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "User1 tiene asignado el rol de inicio de sesión de usuario local de máquina virtual, el cual no permite autenticación mediante Microsoft Entra ID para iniciar sesión interactiva en una VM configurada con Entra ID, por lo que no puede iniciar sesión desde Device1.\n\nUser2 tiene el rol de inicio de sesión de usuario de máquina virtual en el alcance del grupo de recursos RG1, lo que le permite iniciar sesión en VM1 usando credenciales de Microsoft Entra, incluso si el dispositivo no está unido ni registrado en Entra.\n\nUser3 tiene el rol de inicio de sesión de administrador de máquina virtual a nivel de suscripción, pero el inicio de sesión con Microsoft Entra en una VM Windows requiere un dispositivo Windows compatible; un dispositivo Android registrado no permite iniciar sesión interactiva, por lo que no puede iniciar sesión desde Device3."
+},
+{
+  "id": 43,
+  "pregunta": "Tienes una suscripción de Microsoft 365.\n\nTienes una suscripción de Azure que contiene una aplicación web de Azure App Service llamada App1.\n\nTienes varios dispositivos que ejecutan Windows y están inscritos en Microsoft Intune.\n\nImplementas el cliente de Global Secure Access en los dispositivos mediante Intune.\n\nNecesitas configurar acceso privado a App1.\n\n¿Qué deberías hacer a continuación?",
+  "opciones": {
+    "A": "Crear una red remota.",
+    "B": "Configurar un perfil de reenvío de tráfico.",
+    "C": "Implementar un conector de red privada.",
+    "D": "Crear un grupo de seguridad de aplicaciones."
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Para habilitar el acceso privado a una aplicación como App1 mediante Global Secure Access, es necesario configurar un perfil de reenvío de tráfico que defina qué tráfico debe enviarse a través del servicio de acceso seguro.\n\nCrear una red remota se utiliza para conectar ubicaciones físicas a Microsoft Global Secure Access, no para aplicaciones específicas.\n\nImplementar un conector de red privada se usa principalmente con Microsoft Entra Private Access para recursos locales, no para aplicaciones web de Azure App Service ya accesibles desde Azure.\n\nLos grupos de seguridad de aplicaciones se usan para controlar reglas de red, pero no para configurar el enrutamiento de tráfico en Global Secure Access."
+},
+{
+  "id": 44,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nCreas una revisión de acceso llamada Review1. Review1 requiere que cada seis meses, los propietarios de grupos de Microsoft 365 revisen el acceso de los usuarios invitados a sus grupos.\n\nNecesitas asegurarte de que, si los propietarios del grupo no revisan la membresía de Review1, los usuarios invitados se eliminen automáticamente.\n\n¿Qué configuración deberías establecer para Review1?",
+  "opciones": {
+    "A": "Programación",
+    "B": "Cuando se complete",
+    "C": "General",
+    "D": "Revisores"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "La configuración \"Cuando se complete\" en una revisión de acceso de Microsoft Entra permite definir qué ocurre cuando los revisores no responden o cuando la revisión finaliza, incluyendo la eliminación automática de usuarios que no fueron aprobados.\n\nLa opción de Programación solo define la frecuencia de la revisión, pero no las acciones automáticas.\n\nLa configuración General se usa para opciones básicas como el nombre o el alcance de la revisión.\n\nLa opción Revisores solo define quién realizará la revisión, pero no controla el comportamiento automático cuando no se completa."
+},
+{
+  "id": 45,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTodos los usuarios deben usar la aplicación Microsoft Authenticator para la autenticación multifactor (MFA) al acceder a los servicios de Microsoft 365.\n\nAlgunos usuarios informan que recibieron una solicitud de MFA en su aplicación Microsoft Authenticator sin haber iniciado una solicitud de inicio de sesión.\n\nNecesitas bloquear automáticamente a los usuarios cuando informen una solicitud de MFA que no iniciaron.\n\nSolución: Desde el centro de administración de Microsoft Entra, configuras la configuración de alertas de fraude para la autenticación multifactor (MFA).\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "La configuración de alertas de fraude de MFA en Microsoft Entra permite que los usuarios reporten solicitudes de autenticación que no iniciaron directamente desde la aplicación Microsoft Authenticator.\n\nCuando esta opción está habilitada, el sistema puede bloquear automáticamente al usuario o marcar su cuenta como de alto riesgo, evitando accesos no autorizados posteriores.\n\nPor ello, esta solución sí cumple con el objetivo de bloquear automáticamente a los usuarios cuando reportan solicitudes de MFA fraudulentas."
+},
+{
+  "id": 46,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen teléfonos móviles y portátiles con Windows 10.\n\nLos usuarios trabajan con frecuencia desde ubicaciones remotas que no tienen acceso a Wi-Fi ni conectividad móvil. Mientras trabajan desde las ubicaciones remotas, los usuarios conectan su portátil a una red cableada que tiene acceso a Internet.\n\nPlaneas implementar autenticación multifactor (MFA).\n\n¿Qué método de autenticación MFA pueden usar los usuarios desde la ubicación remota?",
+  "opciones": {
+    "A": "Windows Hello for Business",
+    "B": "una contraseña de aplicación",
+    "C": "una notificación mediante la aplicación Microsoft Authenticator",
+    "D": "preguntas de seguridad"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Windows Hello for Business permite la autenticación multifactor directamente desde el dispositivo Windows mediante biometría o PIN seguro, sin requerir conectividad móvil o notificaciones externas.\n\nLas contraseñas de aplicación no proporcionan MFA interactivo para el inicio de sesión del usuario.\n\nLas notificaciones de Microsoft Authenticator requieren conectividad móvil o de datos en el teléfono, lo cual no está disponible en las ubicaciones remotas.\n\nLas preguntas de seguridad no se consideran un método MFA seguro ni se utilizan para este tipo de escenarios de acceso."
+},
+{
+  "id": 47,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) con la siguiente configuración:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Cuál es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "un correo electrónico a una dirección fuera de tu organización",
+    "B": "una tarjeta inteligente",
+    "C": "un token de seguridad FIDO2",
+    "D": "un chat de Microsoft Teams"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Microsoft Entra SSPR permite usar un correo electrónico alternativo (externo a la organización) como método de verificación para restablecer la contraseña cuando solo se requiere un método de autenticación.\n\nLas tarjetas inteligentes no se utilizan como método de verificación para SSPR.\n\nLos tokens FIDO2 se usan para autenticación sin contraseña, pero no como método de verificación para el restablecimiento de contraseña de autoservicio.\n\nMicrosoft Teams no es un método de autenticación válido para SSPR."
+},
+{
+  "id": 48,
+  "pregunta": "Creas una directiva de Acceso Condicional que bloquea el acceso cuando un usuario activa una alerta de inicio de sesión de alta gravedad.\n\nNecesitas probar la directiva bajo las siguientes condiciones:\n\n- Un usuario inicia sesión desde otro país.\n- Un usuario activa un riesgo de inicio de sesión.\n\n¿Qué deberías usar para completar la prueba?",
+  "opciones": {
+    "A": "la herramienta What If de Acceso Condicional",
+    "B": "los registros de inicio de sesión de Microsoft Entra",
+    "C": "los registros de actividad de Microsoft Defender for Cloud Apps",
+    "D": "las revisiones de acceso de Microsoft Entra"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "La herramienta What If de Acceso Condicional permite simular diferentes escenarios de inicio de sesión, como ubicación geográfica y nivel de riesgo, para verificar cómo se aplican las directivas sin afectar a los usuarios reales.\n\nLos registros de inicio de sesión solo muestran eventos pasados, pero no permiten probar o simular políticas.\n\nLos registros de actividad de Defender for Cloud Apps se enfocan en acciones dentro de aplicaciones, no en la evaluación de políticas de Acceso Condicional.\n\nLas revisiones de acceso se utilizan para auditar permisos de usuarios, no para probar directivas de acceso."
+},
+{
+  "id": 49,
+  "pregunta": "Tienes una aplicación local (on-premises) llamada App1.\n\nTienes un inquilino de Microsoft Entra.\n\nPlaneas publicar App1 usando Microsoft Entra Private Access.\n\nNecesitas habilitar el perfil de acceso privado.\n\n¿Qué panel (blade) deberías usar en el centro de administración de Microsoft Entra?",
+  "opciones": {
+    "A": "Redes remotas",
+    "B": "Reenvío de tráfico",
+    "C": "Perfiles de seguridad",
+    "D": "Conectores"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "En Microsoft Entra Private Access, el perfil de acceso privado se habilita desde el panel de Reenvío de tráfico (Traffic forwarding), donde se definen los perfiles que controlan cómo se enruta el tráfico hacia aplicaciones privadas.\n\nEl panel de Redes remotas se utiliza para conectar ubicaciones físicas o redes completas al servicio, no para habilitar perfiles de acceso privado.\n\nPerfiles de seguridad se usan para configuraciones de protección y no para el enrutamiento de acceso privado.\n\nEl panel de Conectores se utiliza para implementar los conectores que proporcionan conectividad a aplicaciones locales, pero no es donde se habilita el perfil de acceso privado."
+},
+{
+  "id": 50,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Rol\nUser1 | Administrador de usuarios\nUser2 | Administrador de contraseñas\nUser3 | Lector de seguridad\nUser4 | Usuario\n\nHabilitas el restablecimiento de contraseña de autoservicio (SSPR) para todos los usuarios y configuras SSPR para requerir preguntas de seguridad como el único método de autenticación.\n\n¿Qué usuarios deben usar preguntas de seguridad al restablecer su contraseña?",
+  "opciones": {
+    "A": "Solo User4",
+    "B": "Solo User3 y User4",
+    "C": "Solo User1 y User4",
+    "D": "Solo User1, User3 y User4",
+    "E": "User1, User2, User3 y User4"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "En Microsoft Entra ID, los usuarios con roles administrativos como Administrador de usuarios y Administrador de contraseñas no pueden usar preguntas de seguridad para SSPR, incluso si este método está configurado, por razones de seguridad.\n\nUser1 y User2 tienen roles administrativos, por lo que no pueden usar preguntas de seguridad.\n\nUser3 (Lector de seguridad) y User4 (Usuario estándar) no tienen privilegios administrativos elevados, por lo que sí deben usar preguntas de seguridad para restablecer su contraseña.\n\nPor lo tanto, la respuesta correcta es que solo User3 y User4 deben usar preguntas de seguridad."
+},
+{
+  "id": 51,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene un usuario llamado User1 y las directivas de Acceso Condicional que se muestran en la siguiente tabla:\n\nNombre | Estado | Requisito de acceso condicional\nCAPolicy1 | Activada | Los usuarios se conectan desde una dirección IP de confianza.\nCAPolicy2 | Activada | Los dispositivos de los usuarios están marcados como compatibles.\nCAPolicy3 | Solo informe | El riesgo de inicio de sesión de los usuarios es bajo.\n\nNecesitas evaluar qué directivas se aplicarán a User1 cuando User1 intente iniciar sesión desde varias direcciones IP.\n\n¿Qué característica deberías usar?",
+  "opciones": {
+    "A": "Revisiones de acceso",
+    "B": "Puntuación segura de identidad",
+    "C": "la herramienta What If",
+    "D": "la herramienta de prueba de conectividad de red de Microsoft 365"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "La herramienta What If de Acceso Condicional permite simular intentos de inicio de sesión con diferentes condiciones como ubicación IP, cumplimiento del dispositivo y nivel de riesgo, mostrando qué directivas se aplicarían o solo se registrarían en modo informe.\n\nLas revisiones de acceso se utilizan para auditar y revisar permisos de usuarios, no para probar políticas de inicio de sesión.\n\nLa Puntuación segura de identidad proporciona recomendaciones de seguridad generales, pero no evalúa escenarios específicos de políticas de acceso condicional.\n\nLa herramienta de conectividad de red de Microsoft 365 se utiliza para diagnosticar problemas de red, no para evaluar políticas de acceso condicional."
+},
+{
+  "id": 52,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado contoso.com.\n\nTodos los usuarios que ejecutan aplicaciones registradas en Microsoft Entra ID están sujetos a directivas de Acceso Condicional.\n\nNecesitas evitar que los usuarios usen autenticación heredada (legacy authentication).\n\n¿Qué deberías incluir en las directivas de Acceso Condicional para filtrar los intentos de autenticación heredada?",
+  "opciones": {
+    "A": "una condición de aplicaciones en la nube o acciones",
+    "B": "una condición de riesgo de usuario",
+    "C": "una condición de aplicaciones cliente",
+    "D": "una condición de riesgo de inicio de sesión"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "En Acceso Condicional de Microsoft Entra, la condición de aplicaciones cliente permite distinguir entre clientes modernos y autenticación heredada, lo que hace posible bloquear específicamente los intentos que usan protocolos antiguos.\n\nLa condición de aplicaciones en la nube o acciones define a qué aplicaciones se aplica la política, pero no filtra el tipo de autenticación.\n\nLas condiciones de riesgo de usuario y de riesgo de inicio de sesión se basan en evaluaciones de riesgo de seguridad, no en el método de autenticación utilizado.\n\nPor lo tanto, la condición correcta para bloquear autenticación heredada es la de aplicaciones cliente."
+},
+{
+  "id": 53,
+  "pregunta": "Tienes una suscripción de Azure que contiene los roles personalizados que se muestran en la siguiente tabla:\n\nNombre | Tipo\nRole1 | Rol de Microsoft Entra\nRole2 | Rol de suscripción de Azure\n\nNecesitas crear un rol personalizado de Azure llamado Role3 usando el portal de Azure. Role3 usará los permisos base de un rol existente.\n\n¿Qué roles puedes clonar para crear Role3?",
+  "opciones": {
+    "A": "Solo Role2",
+    "B": "Solo roles integrados de suscripción de Azure",
+    "C": "roles integrados de suscripción de Azure y Role2 solamente",
+    "D": "roles integrados de suscripción de Azure y roles integrados de Microsoft Entra solamente",
+    "E": "Role1, Role2, roles integrados de suscripción de Azure y roles integrados de Microsoft Entra"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Los roles personalizados de Azure (Azure RBAC) solo pueden clonarse a partir de roles de suscripción de Azure, ya sean integrados (built-in) o personalizados existentes dentro de Azure RBAC.\n\nRole2 es un rol personalizado de suscripción de Azure, por lo que sí puede usarse como base.\n\nLos roles de Microsoft Entra (como Role1 o los roles integrados de Entra) pertenecen al directorio y no al ámbito de Azure RBAC, por lo que no pueden clonarse para crear roles personalizados de Azure.\n\nPor ello, únicamente se pueden clonar roles integrados de suscripción de Azure y Role2."
+},
+{
+  "id": 54,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que usa Microsoft Defender for Cloud Apps.\n\nTienes varias aplicaciones de terceros que acceden a los recursos de la suscripción.\n\nNecesitas supervisar el acceso de las aplicaciones de terceros.\n\n¿Qué deberías crear?",
+  "opciones": {
+    "A": "una directiva de acceso",
+    "B": "una directiva de permisos de aplicaciones",
+    "C": "una directiva de aplicaciones OAuth",
+    "D": "una directiva de protección de endpoints"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "En Microsoft Defender for Cloud Apps, las directivas de aplicaciones OAuth se utilizan para supervisar y controlar las aplicaciones de terceros que acceden a los recursos mediante permisos OAuth.\n\nLas directivas de acceso se enfocan en controlar sesiones de usuario y accesos en tiempo real, no específicamente en aplicaciones de terceros.\n\nLas directivas de permisos de aplicaciones no son un tipo estándar para este propósito en Defender for Cloud Apps.\n\nLas directivas de protección de endpoints están relacionadas con la seguridad de dispositivos, no con la supervisión de aplicaciones de terceros."
+},
+{
+  "id": 55,
+  "pregunta": "Tienes una suscripción de Azure llamada Sub1 que está vinculada a un inquilino de Microsoft Entra. El inquilino contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2\nUser3 | Group3\n\nSub1 contiene un grupo de recursos llamado RG1.\n\nEl inquilino contiene los grupos que se muestran en la siguiente tabla:\n\nNombre | Rol | En el recurso\nGroup1 | Inicio de sesión de usuario local de máquina virtual | Sub1\nGroup2 | Inicio de sesión de usuario de máquina virtual | RG1\nGroup3 | Colaborador de máquina virtual | VM1\n\nImplementas una máquina virtual llamada VM1 en RG1. VM1 ejecuta Windows Server y tiene habilitado el inicio de sesión con Microsoft Entra.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede iniciar sesión en VM1.",
+    "B": "User2 puede iniciar sesión en VM1.",
+    "C": "User3 puede iniciar sesión en VM1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "Sí"
+  },
+  "explicacion": "User1 pertenece a Group1, que tiene asignado el rol de Inicio de sesión de usuario local de máquina virtual en el alcance de la suscripción Sub1, lo que permite iniciar sesión en VM1.\n\nUser2 pertenece a Group2, que tiene el rol de Inicio de sesión de usuario de máquina virtual asignado al grupo de recursos RG1 donde se encuentra VM1, por lo que puede iniciar sesión.\n\nUser3 pertenece a Group3, que tiene el rol de Colaborador de máquina virtual asignado directamente a VM1, lo que también incluye permisos para iniciar sesión en la máquina virtual."
+},
+{
+  "id": 56,
+  "pregunta": "Tienes un dominio de Active Directory que se sincroniza con un inquilino de Microsoft Entra.\n\nLa red local contiene un servidor VPN que se autentica contra el dominio de Active Directory local. El servidor VPN NO admite autenticación multifactor (MFA) de Microsoft Entra.\n\nNecesitas recomendar una solución para proporcionar MFA de Microsoft Entra para las conexiones VPN.\n\n¿Qué deberías incluir en la recomendación?",
+  "opciones": {
+    "A": "Proxy de aplicaciones de Microsoft Entra",
+    "B": "un proxy de Protección de contraseñas de Microsoft Entra",
+    "C": "Servidor de directivas de red (NPS)",
+    "D": "un proxy de autenticación de paso a través"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "El Servidor de directivas de red (NPS) se integra con Microsoft Entra MFA mediante la extensión de NPS para permitir MFA en escenarios de VPN y RADIUS, incluso cuando el servidor VPN no admite MFA de forma nativa.\n\nEl Proxy de aplicaciones de Microsoft Entra se usa para publicar aplicaciones locales, no para proteger accesos VPN.\n\nEl proxy de Protección de contraseñas se utiliza para aplicar políticas de contraseñas en Active Directory local, no para MFA.\n\nEl proxy de autenticación de paso a través se usa para autenticar usuarios contra AD local desde Microsoft Entra, pero no agrega MFA a conexiones VPN."
+},
+{
+  "id": 57,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Rol\nUser1 | Administrador global\nUser2 | Administrador de acceso seguro global\nUser3 | Administrador de roles con privilegios\n\nConfiguras Microsoft Entra Internet Access.\n\n¿Qué usuarios pueden administrar Microsoft Entra Internet Access?",
+  "opciones": {
+    "A": "Solo User1",
+    "B": "Solo User2",
+    "C": "Solo User3",
+    "D": "Solo User1 y User2",
+    "E": "User1, User2 y User3"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Microsoft Entra Internet Access es parte de las capacidades de acceso seguro global y su administración completa está permitida únicamente para el rol de Administrador global.\n\nAunque User2 tiene el rol de Administrador de acceso seguro global, este rol se enfoca principalmente en Microsoft Entra Private Access e Internet Access en escenarios específicos, pero no otorga control total de administración en todas las configuraciones.\n\nEl rol de Administrador de roles con privilegios (User3) solo gestiona asignaciones de roles y no administra servicios como Entra Internet Access.\n\nPor ello, únicamente User1 puede administrar Microsoft Entra Internet Access."
+},
+{
+  "id": 58,
+  "pregunta": "Tienes una suscripción de Azure llamada Sub1 que contiene dos grupos de recursos llamados RG1 y RG2. Sub1 contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de\nUser1 | Group1, Group2\nUser2 | Group2\nUser3 | Group3\n\nSub1 contiene los recursos que se muestran en la siguiente tabla:\n\nNombre | Tipo | En grupo de recursos\nVM1 | Máquina virtual | RG1\nVault1 | Azure Key Vault | RG1\nVault2 | Azure Key Vault | RG2\n\nCreas las asignaciones de control de acceso basado en roles (RBAC) que se muestran en la siguiente tabla:\n\nRol | Miembro de | Alcance\nLector | Group1 | Sub1\nUsuario de secretos de Key Vault | Group2 | RG2\nPropietario | Group3 | RG1\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede leer el contenido de los secretos almacenados en Vault1.",
+    "B": "User2 puede leer el contenido de los secretos almacenados en Vault2.",
+    "C": "User3 puede actualizar la configuración de VM1."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "Sí"
+  },
+  "explicacion": "User1 pertenece a Group1 y Group2. Como miembro de Group1 tiene el rol de Lector a nivel de la suscripción, lo que solo permite ver recursos pero no leer secretos de Azure Key Vault, ya que los secretos requieren permisos específicos de Key Vault.\n\nAunque User1 también pertenece a Group2, el rol de Usuario de secretos de Key Vault está asignado únicamente en RG2, y Vault1 se encuentra en RG1, por lo que User1 no tiene permisos para leer secretos en Vault1.\n\nUser2 pertenece a Group2 y este grupo tiene el rol de Usuario de secretos de Key Vault en el alcance RG2, donde se encuentra Vault2, por lo que sí puede leer los secretos almacenados en Vault2.\n\nUser3 pertenece a Group3, que tiene asignado el rol de Propietario en el alcance RG1, lo que otorga permisos completos sobre los recursos en RG1, incluyendo la máquina virtual VM1, por lo que puede actualizar su configuración."
+},
+{
+  "id": 59,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nConfiguras una directiva de Acceso Condicional como se muestra en el panel de directiva de Acceso Condicional.\n\nRevisas la configuración del rol Administrador de usuarios como se muestra en los detalles de configuración del rol.\n\nRevisas las asignaciones del rol Administrador de usuarios como se muestra en el panel de asignaciones de roles.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "imagen": "img/p2.png",
+  "opciones": {
+    "A": "Antes de que Admin1 pueda realizar una tarea que requiera el rol de Administrador de usuarios, un aprobador debe aprobar la solicitud de activación.",
+    "B": "Admin2 puede solicitar la activación del rol Administrador de usuarios por un período de dos horas.",
+    "C": "Si Admin3 se conecta al centro de administración de Microsoft Entra y luego activa el rol Administrador de usuarios, se le solicitará autenticarse usando autenticación multifactor (MFA) dos veces."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "Según la configuración de Privileged Identity Management (PIM) para el rol Administrador de usuarios, se requiere aprobación para que algunos administradores activen el rol, por lo que Admin1 necesita la aprobación de un aprobador antes de poder usarlo.\n\nLa configuración del rol permite definir una duración específica para la activación, y en este caso se permite que Admin2 solicite la activación por dos horas.\n\nAunque se requiere MFA para acceder al centro de administración o activar roles privilegiados, no se solicita MFA dos veces de forma separada para la conexión y la activación del rol, por lo que la afirmación sobre Admin3 es incorrecta."
+},
+{
+  "id": 60,
+  "pregunta": "Planeas implementar un nuevo inquilino de Microsoft Entra.\n\n¿Qué método de autenticación multifactor (MFA) se habilitará de forma predeterminada para el inquilino?",
+  "opciones": {
+    "A": "Microsoft Authenticator",
+    "B": "SMS",
+    "C": "llamada de voz",
+    "D": "OTP por correo electrónico"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En un nuevo inquilino de Microsoft Entra, Microsoft Authenticator se habilita de forma predeterminada como el método principal de autenticación multifactor debido a su mayor nivel de seguridad y compatibilidad con notificaciones push y autenticación sin contraseña.\n\nLos métodos de SMS y llamadas de voz suelen estar deshabilitados o no priorizados por defecto debido a consideraciones de seguridad.\n\nEl OTP por correo electrónico se utiliza principalmente para escenarios específicos como usuarios invitados, no como método MFA predeterminado para todos los usuarios."
+},
+{
+  "id": 61,
+  "pregunta": "Creas un nuevo inquilino de Microsoft 365 E5.\n\nNecesitas asegurarte de que cuando los usuarios se conecten al portal de Microsoft 365 desde una dirección IP anónima, se les solicite usar autenticación multifactor (MFA).\n\n¿Qué deberías configurar en Microsoft Entra ID Protection?",
+  "opciones": {
+    "A": "una directiva de riesgo de inicio de sesión",
+    "B": "una directiva de riesgo de usuario",
+    "C": "una directiva de registro de MFA"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Las direcciones IP anónimas generan eventos de riesgo de inicio de sesión en Microsoft Entra ID Protection.\n\nUna directiva de riesgo de inicio de sesión permite definir acciones como requerir MFA cuando el riesgo detectado es bajo, medio o alto.\n\nLas directivas de riesgo de usuario se basan en comportamientos acumulativos del usuario a lo largo del tiempo, no en eventos específicos de inicio de sesión como una IP anónima.\n\nLa directiva de registro de MFA solo controla cuándo los usuarios deben registrar métodos de MFA, no cuándo se les solicita MFA durante el inicio de sesión."
+},
+{
+  "id": 62,
+  "pregunta": "Tu red contiene un dominio de Active Directory Domain Services (AD DS) local que sincroniza las cuentas de usuario con una suscripción de Microsoft 365 E5.\n\nNecesitas asegurarte de que las directivas de bloqueo de cuentas locales se apliquen a los inicios de sesión de Microsoft Entra.\n\n¿Qué deberías configurar?",
+  "opciones": {
+    "A": "Inicio de sesión único sin interrupciones de Azure Active Directory (Azure AD Seamless SSO)",
+    "B": "Microsoft Entra Cloud Sync",
+    "C": "sincronización de hash de contraseñas",
+    "D": "autenticación de paso a través (pass-through authentication)"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La autenticación de paso a través (pass-through authentication) valida las credenciales directamente contra Active Directory local en tiempo real, lo que permite que las directivas locales de bloqueo de cuentas se apliquen también a los inicios de sesión de Microsoft Entra.\n\nLa sincronización de hash de contraseñas autentica en la nube usando hashes sincronizados, por lo que no aplica directamente las políticas de bloqueo locales en tiempo real.\n\nSeamless SSO solo mejora la experiencia de inicio de sesión, pero no controla la validación de contraseñas.\n\nMicrosoft Entra Cloud Sync se utiliza para sincronizar identidades, no para aplicar políticas de autenticación locales."
+},
+{
+  "id": 63,
+  "pregunta": "Tienes una suscripción de Azure que contiene un grupo de recursos llamado RG1 y cuatro usuarios llamados User1, User2, User3 y User4.\n\nPlaneas asignar a los usuarios los siguientes roles para RG1:\n\n- User1: Lector\n- User2: Colaborador\n- User3: Lector de datos de blobs de almacenamiento\n- User4: Colaborador de máquina virtual\n\nEstás evaluando el uso de control de acceso basado en atributos (ABAC).\n\n¿Qué rol de usuario admitirá el uso de ABAC?",
+  "opciones": {
+    "A": "User1",
+    "B": "User2",
+    "C": "User3",
+    "D": "User4"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "El control de acceso basado en atributos (ABAC) en Azure actualmente se admite principalmente para escenarios de datos, como Azure Storage, mediante roles de datos que pueden evaluarse con condiciones basadas en atributos.\n\nEl rol de Lector de datos de blobs de almacenamiento (asignado a User3) es compatible con ABAC, lo que permite aplicar condiciones adicionales como atributos del recurso o del solicitante.\n\nLos roles generales como Lector y Colaborador no admiten actualmente condiciones ABAC.\n\nEl rol de Colaborador de máquina virtual tampoco admite ABAC para control detallado basado en atributos."
+},
+{
+  "id": 64,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un equipo de Microsoft Teams llamado Team1 y dos grupos de Microsoft 365 llamados Group1 y Group2. La suscripción contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de | Rol\nUser1 | Group1 | Ninguno\nUser2 | Group2 | Ninguno\nUser3 | Group1 | Administrador global\n\nCreas un paquete de acceso que tiene la siguiente configuración:\n\nNombre: Package1\n\nRoles de recursos:\n- Team1: Propietario\n\nUsuarios que pueden solicitar acceso: Para usuarios en tu directorio\n- Usuarios y grupos específicos: Group1\n\nRequerir aprobación: Sí\n- Requerir justificación del solicitante: No\n- Cuántas etapas: 1\n- Primer aprobador: Team1, User3\n- Requerir justificación del aprobador: Sí\n\nHabilitar nuevas solicitudes: Sí\n\nExpiración:\n- Las asignaciones del paquete de acceso expiran: 7 días\n- Los usuarios pueden solicitar un período específico: Sí\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede obtener acceso a Team1 solicitando Package1.",
+    "B": "User2 puede obtener acceso a Team1 solicitando Package1.",
+    "C": "User3 puede aprobar su propia solicitud para Package1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece a Group1, que está incluido como grupo autorizado para solicitar el paquete de acceso, por lo que puede solicitar Package1 y, tras la aprobación correspondiente, obtener acceso como propietario de Team1.\n\nUser2 pertenece a Group2, que no está incluido en los usuarios o grupos específicos permitidos para solicitar acceso, por lo que no puede solicitar Package1.\n\nAunque User3 es uno de los aprobadores configurados y además es Administrador global, Microsoft Entra Entitlement Management no permite que un usuario apruebe su propia solicitud de paquete de acceso, por lo que no puede aprobarse a sí mismo."
+},
+{
+  "id": 65,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) con la siguiente configuración:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Cuál es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "un chat de Microsoft Teams",
+    "B": "una notificación de aplicación móvil",
+    "C": "un código de aplicación móvil",
+    "D": "un token de seguridad FIDO2"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra SSPR admite el uso de códigos generados por una aplicación móvil (como Microsoft Authenticator) como método de verificación para restablecer contraseñas cuando se requiere al menos un método.\n\nLas notificaciones push de la aplicación móvil se usan principalmente para MFA interactivo, no como método de verificación de SSPR.\n\nMicrosoft Teams no es un método de autenticación válido para SSPR.\n\nLos tokens FIDO2 se utilizan para autenticación sin contraseña, pero no como método de verificación para SSPR."
+},
+{
+  "id": 66,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nCreas una revisión de acceso llamada Review1. Review1 requiere que cada seis meses, los propietarios de grupos de Microsoft 365 revisen el acceso de los usuarios invitados a sus grupos.\n\nNecesitas asegurarte de que, si los propietarios del grupo no revisan la membresía de Review1, los usuarios invitados se eliminen automáticamente.\n\n¿Qué configuración deberías establecer para Review1?",
+  "opciones": {
+    "A": "Revisores",
+    "B": "General",
+    "C": "Configuración avanzada",
+    "D": "Configuración al finalizar"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La configuración \"Configuración al finalizar\" (Upon completion settings) en las revisiones de acceso de Microsoft Entra permite definir acciones automáticas cuando los revisores no responden o cuando la revisión termina, como eliminar automáticamente a los usuarios que no fueron aprobados.\n\nLa sección Revisores solo define quién realizará la revisión.\n\nLa configuración General se utiliza para opciones básicas de la revisión.\n\nLa configuración avanzada se usa para opciones adicionales, pero la acción de eliminación automática se controla específicamente al finalizar la revisión."
+},
+{
+  "id": 67,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene dos grupos llamados Group1 y Group2 y los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de | Rol\nUser1 | Group1 | Ninguno\nUser2 | Group1, Group2 | Ninguno\nUser3 | Group2 | Administrador global\n\nLa suscripción contiene una directiva de Acceso Condicional con la siguiente configuración:\n\nNombre: Policy1\n\nAsignaciones:\n\nIncluir:\n- Usuarios y grupos: Group1\n- Roles de directorio: Administrador global\n\nExcluir:\n- Usuarios y grupos: Group2\n\nRecursos de destino:\n- Incluir: Todas las aplicaciones en la nube\n\nControles de acceso:\n- Conceder: Requerir autenticación multifactor (MFA)\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 debe usar autenticación multifactor (MFA) al iniciar sesión en aplicaciones de Microsoft 365.",
+    "B": "User2 debe usar autenticación multifactor (MFA) al iniciar sesión en aplicaciones de Microsoft 365.",
+    "C": "User3 debe usar autenticación multifactor (MFA) al iniciar sesión en aplicaciones de Microsoft 365."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece únicamente a Group1, que está incluido en la directiva de Acceso Condicional y no está excluido, por lo que se le aplicará el requisito de MFA.\n\nUser2 pertenece tanto a Group1 como a Group2. Aunque Group1 está incluido, Group2 está explícitamente excluido, y las exclusiones tienen prioridad, por lo que la directiva no se aplica a User2.\n\nUser3 tiene el rol de Administrador global y por tanto estaría incluido por rol, pero también pertenece a Group2, que está excluido, por lo que la exclusión evita que la directiva se aplique a User3."
+},
+{
+  "id": 68,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un sitio de Microsoft SharePoint Online llamado Site1 y un equipo de Microsoft Teams llamado Team1. La suscripción contiene cinco grupos de seguridad llamados Group1, Group2, Group3, Group4 y Group5.\n\nNecesitas implementar paquetes de acceso para Site1 y Team1. La solución debe cumplir los siguientes requisitos:\n\n- Los miembros de Group3 deben poder solicitar acceso solo a Site1.\n- Los miembros de Group1 deben poder solicitar acceso a Site1 y Team1.\n- Los miembros de Group4 deben poder solicitar acceso a Site1 y Team1.\n- Solo los miembros de Group2 deben poder aprobar las solicitudes de paquetes de acceso de los miembros de Group1.\n- Solo los miembros de Group5 deben poder aprobar las solicitudes de paquetes de acceso de los miembros de Group3 y Group4.\n\n¿Cuál es el número mínimo de paquetes de acceso que deberías crear?",
+  "opciones": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Se necesitan paquetes de acceso separados cuando cambian los recursos incluidos o los flujos de aprobación.\n\nUn paquete debe permitir a Group3 solicitar acceso solo a Site1 y usar aprobadores de Group5.\n\nOtro paquete debe permitir a Group1 solicitar acceso a Site1 y Team1 con aprobadores de Group2.\n\nUn tercer paquete debe permitir a Group4 solicitar acceso a Site1 y Team1 con aprobadores de Group5.\n\nNo se pueden combinar todos los escenarios en menos paquetes porque los grupos solicitantes y los aprobadores requeridos son distintos.\n\nPor ello, el número mínimo de paquetes de acceso necesarios es 3."
+},
+{
+  "id": 69,
+  "pregunta": "Tienes una suscripción de Azure que contiene un usuario llamado User1 y un Azure Key Vault llamado Vault1.\n\nNecesitas asegurarte de que User1 pueda leer los metadatos de los certificados, claves y secretos almacenados en Vault1. La solución debe seguir el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a User1?",
+  "opciones": {
+    "A": "Usuario de secretos de Key Vault",
+    "B": "Usuario criptográfico de Key Vault",
+    "C": "Lector de Key Vault",
+    "D": "Oficial criptográfico de Key Vault"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "El rol Lector de Key Vault permite ver los metadatos de certificados, claves y secretos sin otorgar permisos para leer los valores reales o modificarlos, cumpliendo con el principio de privilegio mínimo.\n\nEl rol Usuario de secretos de Key Vault permite leer el contenido de los secretos, lo cual es más privilegio del necesario.\n\nEl rol Usuario criptográfico de Key Vault se usa para operaciones criptográficas con claves, no solo para ver metadatos.\n\nEl rol Oficial criptográfico de Key Vault tiene permisos elevados para administrar claves y operaciones criptográficas."
+},
+{
+  "id": 70,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nConfiguras el restablecimiento de contraseña de autoservicio (SSPR) con la siguiente configuración:\n\n- Requerir que los usuarios se registren al iniciar sesión: Sí\n- Número de métodos requeridos para restablecer: 1\n\n¿Cuál es un método de autenticación válido disponible para los usuarios?",
+  "opciones": {
+    "A": "una notificación de aplicación móvil",
+    "B": "un token de seguridad FIDO2",
+    "C": "un chat de Microsoft Teams",
+    "D": "un correo electrónico a una dirección fuera de tu organización"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Microsoft Entra SSPR admite notificaciones push de una aplicación móvil (como Microsoft Authenticator) como método de verificación válido cuando solo se requiere un método para restablecer la contraseña.\n\nLos tokens FIDO2 se usan para autenticación sin contraseña, no como método de verificación para SSPR.\n\nMicrosoft Teams no es un método de autenticación válido para SSPR.\n\nEl correo electrónico externo puede usarse en algunos escenarios, pero en este contexto la notificación de aplicación móvil es un método directamente compatible y válido."
+},
+{
+  "id": 71,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nNecesitas poder crear una directiva de sesión de Microsoft Defender for Cloud Apps.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Desde el portal de Microsoft 365 Defender, seleccionar Supervisión de usuarios",
+    "B": "Desde el portal de Microsoft 365 Defender, seleccionar Incorporación/mantenimiento de aplicaciones",
+    "C": "Desde el centro de administración de Microsoft Entra, crear una directiva de Acceso Condicional",
+    "D": "Desde el portal de Microsoft 365 Defender, crear un informe continuo"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Las directivas de sesión de Microsoft Defender for Cloud Apps dependen de la integración con Acceso Condicional de Microsoft Entra para enrutar el tráfico de las aplicaciones a través de Defender for Cloud Apps.\n\nPor ello, primero se debe crear una directiva de Acceso Condicional en Microsoft Entra que use controles de sesión para habilitar el control en tiempo real.\n\nLas opciones de supervisión de usuarios, incorporación de aplicaciones o informes continuos no son requisitos previos para habilitar directivas de sesión."
+},
+{
+  "id": 72,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un sitio de Microsoft SharePoint Online llamado Site1.\n\nNecesitas asegurarte de que los usuarios puedan solicitar acceso a Site1. La solución debe cumplir los siguientes requisitos:\n\n- Aprobar automáticamente las solicitudes de los usuarios según su pertenencia a un grupo.\n- Eliminar automáticamente el acceso después de 30 días.\n\n¿Qué deberías hacer?",
+  "opciones": {
+    "A": "Crear una directiva de Acceso Condicional",
+    "B": "Crear un paquete de acceso",
+    "C": "Configurar la configuración de roles en Microsoft Entra Privileged Identity Management",
+    "D": "Crear una directiva de acceso de Microsoft Defender for Cloud Apps"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los paquetes de acceso de Microsoft Entra Entitlement Management permiten que los usuarios soliciten acceso a recursos como sitios de SharePoint y que las solicitudes se aprueben automáticamente según reglas, como la pertenencia a grupos.\n\nAdemás, permiten configurar expiración automática del acceso, cumpliendo con el requisito de eliminación después de 30 días.\n\nAcceso Condicional controla cómo se accede a los recursos, no gestiona solicitudes y expiraciones de acceso.\n\nPrivileged Identity Management se utiliza para roles privilegiados, no para acceso a recursos como sitios de SharePoint.\n\nDefender for Cloud Apps se centra en supervisión y control de sesiones, no en flujos de solicitud de acceso."
+},
+{
+  "id": 73,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nNecesitas crear una directiva de Acceso Condicional para administrar el acceso administrativo al inquilino. La solución debe garantizar que los administradores se autentiquen utilizando un método de autenticación multifactor (MFA) resistente al phishing.\n\n¿Qué tres métodos de autenticación deberías incluir en la solución? Cada respuesta correcta presenta una solución completa.",
+  "opciones": {
+    "A": "Windows Hello for Business",
+    "B": "una clave de seguridad FIDO2",
+    "C": "autenticación basada en certificados (multifactor)",
+    "D": "llamada de voz",
+    "E": "SMS",
+    "F": "OTP por correo electrónico",
+    "G": "autenticación basada en certificados (un solo factor)",
+    "H": "Microsoft Authenticator"
+  },
+  "respuestaCorrecta": [
+    "A",
+    "B",
+    "C"
+  ],
+  "explicacion": "Los métodos resistentes al phishing en Microsoft Entra son aquellos que no pueden ser fácilmente interceptados o reutilizados por atacantes.\n\nWindows Hello for Business usa credenciales vinculadas al dispositivo y biometría o PIN seguro, lo que lo hace resistente al phishing.\n\nLas claves de seguridad FIDO2 proporcionan autenticación fuerte basada en hardware y son inherentemente resistentes al phishing.\n\nLa autenticación basada en certificados en modo multifactor también es considerada resistente al phishing.\n\nMétodos como llamadas de voz, SMS, OTP por correo electrónico y Microsoft Authenticator con notificaciones push no se consideran completamente resistentes al phishing.\n\nLa autenticación basada en certificados de un solo factor no cumple con el requisito de MFA."
+},
+{
+  "id": 74,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene dos grupos llamados Group1 y Group2 y los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de | Rol\nUser1 | Group1 | Ninguno\nUser2 | Group2 | Administrador global\nUser3 | Group1, Group2 | Ninguno\n\nCreas las siguientes directivas de Acceso Condicional:\n\nPolicy1:\n- Usuarios incluidos: Group1\n- Usuarios excluidos: Group2\n- Recursos de destino: Todas las aplicaciones en la nube\n- Conceder acceso: Requerir autenticación multifactor (MFA)\n- Sesión: Sesión de navegador persistente = Nunca persistente\n\nPolicy2:\n- Usuarios incluidos:\n  - Roles de directorio: Administrador global\n  - Usuarios y grupos: User3\n- Usuarios excluidos: Group2\n- Recursos de destino: Todas las aplicaciones en la nube\n- Sesión: Frecuencia de inicio de sesión = Autenticación periódica cada 2 horas\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 verá la opción Mantener sesión iniciada al iniciar sesión en el portal de Microsoft 365.",
+    "B": "User2 debe volver a autenticarse en las aplicaciones de Microsoft 365 cada dos horas.",
+    "C": "User3 debe volver a autenticarse en las aplicaciones de Microsoft 365 cada dos horas."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece a Group1 y no está en Group2, por lo que se le aplica Policy1. Esta directiva establece que la sesión del navegador nunca sea persistente, lo que hace que se muestre la opción de Mantener sesión iniciada al iniciar sesión.\n\nUser2 pertenece a Group2 y está explícitamente excluido tanto de Policy1 como de Policy2, por lo que no se le aplica la configuración de frecuencia de inicio de sesión de dos horas.\n\nUser3 está incluido explícitamente en Policy2, pero también pertenece a Group2, que está configurado como excluido. Las exclusiones tienen prioridad, por lo que Policy2 no se aplica a User3 y no se le exige volver a autenticarse cada dos horas."
+},
+{
+  "id": 75,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los dispositivos que se muestran en la siguiente tabla:\n\nNombre | Plataforma | Tipo de unión\nDevice1 | Windows 11 | Microsoft Entra registrado\nDevice2 | Windows 10 | Microsoft Entra unido\nDevice3 | Windows 10 | Microsoft Entra registrado\nDevice4 | Android | Microsoft Entra registrado\n\nPlaneas configurar Microsoft Entra Private Access.\n\nImplementas el cliente de Global Secure Access en los dispositivos compatibles.\n\n¿Desde qué dispositivos puedes usar Private Access?",
+  "opciones": {
+    "A": "Solo Device1",
+    "B": "Solo Device2",
+    "C": "Solo Device2 y Device4",
+    "D": "Device1, Device2 y Device3 solamente",
+    "E": "Device1, Device2, Device3 y Device4"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra Private Access mediante Global Secure Access es compatible con dispositivos Windows unidos a Microsoft Entra (Microsoft Entra joined) y con dispositivos móviles como Android mediante el cliente correspondiente.\n\nDevice2 es Windows 10 unido a Microsoft Entra, por lo que es compatible.\n\nDevice4 es Android registrado en Microsoft Entra, y también es compatible.\n\nLos dispositivos solo registrados (Device1 y Device3 en Windows) no son compatibles para Private Access con el cliente de Global Secure Access.\n\nPor ello, únicamente Device2 y Device4 pueden usar Private Access."
+},
+{
+  "id": 76,
+  "pregunta": "Tienes una suscripción de Azure que contiene una máquina virtual llamada VM1 y un Azure Key Vault llamado Vault1. VM1 tiene una identidad administrada asignada por el sistema.\n\nNecesitas asegurarte de que VM1 pueda recuperar los valores de los secretos almacenados en Vault1. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Configurar la configuración de acceso a recursos para Vault1",
+    "B": "Configurar el modelo de permisos para Vault1",
+    "C": "Agregar una identidad administrada asignada por el usuario a VM1",
+    "D": "Asignar un rol de Azure a VM1"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Cuando se usa Azure Key Vault con el modelo de control de acceso basado en roles (RBAC), el primer paso para permitir que una identidad administrada acceda a los secretos es asignarle un rol de Azure apropiado, como Key Vault Secrets User, en el ámbito del almacén.\n\nEsto minimiza el esfuerzo administrativo al usar permisos centralizados de Azure RBAC en lugar de políticas de acceso heredadas.\n\nNo es necesario agregar una identidad administrada asignada por el usuario porque VM1 ya tiene una identidad administrada del sistema.\n\nConfigurar modelos o configuraciones adicionales no concede por sí solo permisos de acceso."
+},
+{
+  "id": 77,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nAbres el informe de detecciones de riesgo.\n\n¿Qué tipo de detección de riesgo se clasifica como un riesgo de usuario?",
+  "opciones": {
+    "A": "rociado de contraseñas (password spray)",
+    "B": "dirección IP anónima",
+    "C": "propiedades de inicio de sesión no familiares",
+    "D": "inteligencia de amenazas de Microsoft Entra"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "En Microsoft Entra ID Protection, algunas detecciones se clasifican como riesgos de inicio de sesión y otras como riesgos de usuario.\n\nLa detección basada en inteligencia de amenazas de Microsoft Entra se asocia al usuario a lo largo del tiempo y puede indicar que una cuenta ha sido comprometida, por lo que se clasifica como un riesgo de usuario.\n\nDetecciones como dirección IP anónima, propiedades de inicio de sesión no familiares y password spray normalmente se consideran riesgos de inicio de sesión, ya que se relacionan con eventos específicos de autenticación."
+},
+{
+  "id": 78,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nUn dominio de Active Directory local está configurado para sincronizarse con el inquilino de Microsoft Entra. El dominio contiene los servidores que se muestran en la siguiente tabla:\n\nNombre | Sistema operativo | Configuración\nServer1 | Windows Server 2019 | Controlador de dominio\nServer2 | Windows Server 2016 | Controlador de dominio\nServer3 | Windows Server 2019 | Microsoft Entra Connect\n\nLos controladores de dominio no pueden comunicarse con Internet.\n\nImplementas Microsoft Entra Password Protection en Server1 y Server2.\n\nImplementas un nuevo servidor llamado Server4 que ejecuta Windows Server 2022.\n\nNecesitas asegurarte de que Microsoft Entra Password Protection continúe funcionando si falla un solo servidor.\n\n¿Qué deberías implementar en Server4?",
+  "opciones": {
+    "A": "Microsoft Entra Connect",
+    "B": "Microsoft Entra Application Proxy",
+    "C": "Password Change Notification Service (PCNS)",
+    "D": "el servicio proxy de Microsoft Entra Password Protection"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Microsoft Entra Password Protection requiere que los controladores de dominio se comuniquen con Azure a través de uno o más servidores proxy, ya que en este escenario los controladores de dominio no tienen acceso directo a Internet.\n\nPara garantizar alta disponibilidad y tolerancia a fallos, se recomienda implementar el servicio proxy de Microsoft Entra Password Protection en más de un servidor.\n\nAl instalar el servicio proxy en Server4, se asegura que, si uno de los servidores proxy falla, el otro pueda continuar proporcionando conectividad para validar contraseñas.\n\nMicrosoft Entra Connect se utiliza para sincronización de identidades, no para el servicio de proxy de Password Protection.\n\nApplication Proxy y PCNS no cumplen esta función en este escenario."
+},
+{
+  "id": 79,
+  "pregunta": "Un usuario llamado User1 recibe un mensaje de error al intentar acceder al portal de Microsoft Defender.\n\nNecesitas identificar la causa del error. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "Log Analytics",
+    "B": "registros de inicio de sesión",
+    "C": "registros de auditoría",
+    "D": "registros de aprovisionamiento"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los registros de inicio de sesión de Microsoft Entra proporcionan información detallada sobre intentos de autenticación, incluidos errores, directivas de Acceso Condicional aplicadas y motivos de fallos de acceso.\n\nSon la forma más directa y sencilla de diagnosticar por qué un usuario no puede acceder a una aplicación o portal como Microsoft Defender.\n\nLog Analytics requiere configuración adicional y no es necesario para este escenario simple.\n\nLos registros de auditoría rastrean cambios administrativos, no errores de inicio de sesión.\n\nLos registros de aprovisionamiento se centran en la sincronización de usuarios y no en problemas de acceso."
+},
+{
+  "id": 80,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2\nUser3 | Group1, Group2\n\nTienes una directiva de riesgo de usuario con la siguiente configuración:\n\nAsignaciones:\n- Incluir: Group1\n- Excluir: Group2\n\nRiesgo de inicio de sesión: Medio y superior\n\nControles de acceso:\n- Conceder acceso: Requerir cambio de contraseña\n\nCuando los usuarios intentan iniciar sesión, se detectan los niveles de riesgo que se muestran en la siguiente tabla:\n\nUsuario | Nivel de riesgo\nUser1 | Alto\nUser2 | Medio\nUser3 | Alto\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 debe cambiar su contraseña durante el inicio de sesión.",
+    "B": "User2 debe cambiar su contraseña durante el inicio de sesión.",
+    "C": "User3 debe cambiar su contraseña durante el inicio de sesión."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "User1 pertenece a Group1 y no está en Group2, por lo que está incluido en la directiva. Su nivel de riesgo es Alto, que cumple con la condición de Medio o superior, por lo que se le exige cambiar la contraseña.\n\nUser2 pertenece únicamente a Group2, que está explícitamente excluido de la directiva, por lo que no se le aplica el requisito de cambio de contraseña aunque su riesgo sea Medio.\n\nUser3 pertenece tanto a Group1 como a Group2. Aunque Group1 está incluido, Group2 está excluido y las exclusiones tienen prioridad, por lo que la directiva no se aplica a User3, aun cuando su riesgo sea Alto."
+},
+{
+  "id": 81,
+  "pregunta": "Configuras Microsoft Entra Password Protection como se muestra en el panel (Exhibit).\n\nEstás evaluando las siguientes contraseñas:\n\n- Pr0jectlitw@re\n- T@ilw1nd\n- C0nt0s0\n\n¿Cuáles contraseñas se bloquearán?",
+  "imagen": "img/p3.png",
+  "opciones": {
+    "A": "Pr0jectlitw@re y T@ilw1nd solamente",
+    "B": "C0nt0s0 solamente",
+    "C": "C0nt0s0, Pr0jectlitw@re y T@ilw1nd",
+    "D": "C0nt0s0 y T@ilw1nd solamente",
+    "E": "C0nt0s0 y Pr0jectlitw@re solamente"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra Password Protection evalúa las contraseñas utilizando una lista global de contraseñas prohibidas, listas personalizadas y detección inteligente de variaciones comunes.\n\nC0nt0s0 es una variación obvia de \"contoso\", que normalmente se encuentra en la lista de contraseñas bloqueadas.\n\nPr0jectlitw@re y T@ilw1nd son variaciones de palabras comunes (\"projectlitware\" y \"tailwind\"), donde se sustituyen letras por números o símbolos, lo cual Microsoft Entra Password Protection detecta mediante normalización y reglas inteligentes.\n\nDebido a esto, las tres contraseñas se consideran débiles o predecibles y se bloquean."
+},
+{
+  "id": 82,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nNecesitas asegurarte de que los usuarios solo puedan acceder a los recursos de la suscripción desde un dispositivo que tenga conectado el cliente de Global Secure Access.\n\n¿Qué debes hacer primero?",
+  "opciones": {
+    "A": "Habilitar la señalización de Global Secure Access",
+    "B": "Habilitar el etiquetado para aplicar restricciones del inquilino",
+    "C": "Crear una ubicación con nombre",
+    "D": "Crear una red remota"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Para aplicar acceso condicionado basado en Global Secure Access, primero se deben definir redes remotas en Microsoft Entra.\n\nLas redes remotas representan ubicaciones de red que se enrutan a través de Global Secure Access y permiten identificar el tráfico proveniente de dispositivos conectados al cliente.\n\nUna vez creada la red remota, se pueden usar políticas de Conditional Access para permitir únicamente el acceso desde ese tráfico protegido.\n\nLas otras opciones no establecen el enrutamiento ni la base necesaria para identificar dispositivos conectados al cliente de Global Secure Access."
+},
+{
+  "id": 83,
+  "pregunta": "Necesitas configurar los ajustes de MFA para los usuarios que se conectan desde la oficina de Boston. La solución debe cumplir con los requisitos de autenticación y de acceso.\n\n¿Qué debes incluir en la configuración?",
+  "opciones": {
+    "A": "Ubicaciones con nombre que tengan un rango de direcciones IP privadas",
+    "B": "Ubicaciones con nombre que tengan un rango de direcciones IP públicas",
+    "C": "Direcciones IP de confianza que tengan un rango de direcciones IP públicas",
+    "D": "Direcciones IP de confianza que tengan un rango de direcciones IP privadas"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "En Microsoft Entra Conditional Access, las ubicaciones con nombre se utilizan para definir ubicaciones de red basadas en rangos de direcciones IP públicas.\n\nLas oficinas físicas normalmente se identifican mediante IP públicas (salida a Internet), no privadas.\n\nEstas ubicaciones con nombre permiten aplicar o excluir políticas de MFA según desde dónde se conecten los usuarios.\n\nLas direcciones IP privadas no son válidas para identificar ubicaciones externas, y las IP de confianza se usan para escenarios distintos (como omitir MFA), no para cumplir requisitos de acceso condicional basados en ubicación."
+},
+{
+  "id": 84,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios deben usar la aplicación Microsoft Authenticator para autenticación multifactor (MFA) al acceder a los servicios de Microsoft 365.\n\nAlgunos usuarios informan que recibieron una solicitud de MFA en Microsoft Authenticator sin haber iniciado sesión.\n\nNecesitas bloquear automáticamente a los usuarios cuando informen una solicitud de MFA que no iniciaron.\n\nSolución: Desde el centro de administración de Microsoft Entra, configuras los ajustes de Notificaciones para MFA.\n\n¿Esta solución cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Configurar únicamente las notificaciones de MFA en Microsoft Entra no bloquea automáticamente a los usuarios cuando reportan solicitudes fraudulentas.\n\nLas notificaciones permiten alertar o informar, pero no aplican acciones automáticas de bloqueo o mitigación.\n\nPara lograr el bloqueo automático se deben usar capacidades como Microsoft Entra ID Protection, detección de riesgo de usuario y políticas de acceso condicional que respondan al riesgo.\n\nPor lo tanto, solo configurar las notificaciones de MFA no cumple con el objetivo planteado."
+},
+{
+  "id": 85,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un sitio de SharePoint Online llamado Site1 y un equipo de Microsoft Teams llamado Team1. La suscripción contiene cinco grupos de seguridad llamados Group1, Group2, Group3, Group4 y Group5.\n\nNecesitas implementar paquetes de acceso (access packages) para Site1 y Team1 con los siguientes requisitos:\n\n- Los miembros de Group3 solo deben poder solicitar acceso a Site1.\n- Los miembros de Group1 deben poder solicitar acceso a Site1 y Team1.\n- Los miembros de Group4 deben poder solicitar acceso a Site1 y Team1.\n- Solo los miembros de Group2 pueden aprobar solicitudes de acceso de miembros de Group1.\n- Solo los miembros de Group5 pueden aprobar solicitudes de acceso de miembros de Group3 y Group4.\n\n¿Cuál es el número mínimo de paquetes de acceso que debes crear?",
+  "opciones": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Se requieren tres paquetes de acceso para cumplir con los distintos conjuntos de recursos y flujos de aprobación.\n\nUn paquete puede cubrir acceso a Site1 únicamente para Group3 con aprobación de Group5.\n\nUn segundo paquete puede cubrir acceso a Site1 y Team1 para Group1 con aprobación de Group2.\n\nUn tercer paquete puede cubrir acceso a Site1 y Team1 para Group4 con aprobación de Group5.\n\nNo es posible combinar todos los escenarios en menos paquetes debido a los diferentes aprobadores y combinaciones de recursos.\n\nPor lo tanto, el número mínimo de access packages necesarios es 3."
+},
+{
+  "id": 86,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen teléfonos móviles y laptops con Windows 10.\n\nLos usuarios trabajan frecuentemente desde ubicaciones remotas que no tienen acceso a Wi-Fi ni conectividad móvil. Mientras trabajan desde estas ubicaciones remotas, conectan su laptop a una red cableada que tiene acceso a Internet.\n\nPlaneas implementar autenticación multifactor (MFA).\n\n¿Qué método de autenticación MFA pueden usar los usuarios desde la ubicación remota?",
+  "opciones": {
+    "A": "una notificación mediante la aplicación Microsoft Authenticator",
+    "B": "una contraseña de aplicación",
+    "C": "Windows Hello for Business",
+    "D": "SMS"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "En las ubicaciones remotas no hay conectividad móvil ni Wi-Fi, por lo que los métodos que dependen del teléfono (notificaciones de Microsoft Authenticator o SMS) no funcionarán.\n\nLas contraseñas de aplicación no se consideran un método MFA interactivo moderno y no cumplen con escenarios actuales de MFA.\n\nWindows Hello for Business utiliza autenticación basada en dispositivo (PIN, biometría y claves criptográficas) y funciona mientras el equipo tenga conexión a Internet, incluso si el teléfono móvil no tiene conectividad.\n\nPor lo tanto, el método MFA que pueden usar desde la ubicación remota es Windows Hello for Business."
+},
+{
+  "id": 87,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene un grupo llamado Group2 y una unidad administrativa llamada Department1.\n\nDepartment1 contiene ciertos usuarios, grupos y asignaciones administrativas.\n\nCon base en esta configuración, determina qué acciones administrativas están permitidas.",
+  "imagen": "img/p4.png",
+  "opciones": {
+    "A": "Admin1 puede restablecer las contraseñas de User3 y User4.",
+    "B": "Admin1 puede agregar User1 al Group2.",
+    "C": "Admin2 puede restablecer la contraseña de User1."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "Las unidades administrativas en Microsoft Entra limitan el alcance de los permisos administrativos.\n\nAdmin1 solo tiene permisos dentro del ámbito configurado en Department1, por lo que no puede administrar usuarios o grupos fuera de ese alcance (como Group2 o ciertos usuarios).\n\nAdmin2 sí tiene permisos suficientes dentro del ámbito correspondiente para restablecer la contraseña de User1.\n\nPor eso:\n- Admin1 no puede restablecer contraseñas de User3 y User4.\n- Admin1 no puede agregar User1 a Group2.\n- Admin2 sí puede restablecer la contraseña de User1."
+},
+{
+  "id": 88,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de | Autenticación multifactor (MFA)\nUser1 | Group1 | Deshabilitado\nUser2 | Group2 | Forzado\n\nTienes las ubicaciones que se muestran en la siguiente tabla.\n\nNombre | Espacio de direcciones privadas | Espacio de direcciones públicas NAT\nLocation1 | 10.10.0.0/16 | 20.93.15.0/24\nLocation2 | 192.168.0.0/16 | 193.17.17.0/24\n\nEl inquilino contiene una ubicación con nombre que tiene las siguientes configuraciones:\n\n- Nombre: Location1\n- Marcar como ubicación de confianza: Habilitado\n- Rango IPv4: 10.10.0.0/16\n\nMFA tiene un rango de direcciones IP de confianza de 193.17.17.0/24.\n\nTienes una directiva de Acceso Condicional que tiene las siguientes configuraciones:\n\n- Nombre: CAPolicy1\n- Asignaciones\n  - Usuarios o identidades de carga de trabajo: Group1\n  - Aplicaciones en la nube o acciones: Todas las aplicaciones en la nube\n- Condiciones\n  - Ubicaciones: Todas las ubicaciones de confianza\n- Controles de acceso\n  - Conceder\n    - Conceder acceso: Requerir autenticación multifactor\n  - Sesión: 0 controles seleccionados\n- Habilitar directiva: Activada\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "Si User1 se conecta al inquilino desde la dirección IP 10.10.0.150, se le solicitará MFA.",
+    "B": "Si User2 se conecta al inquilino desde la dirección IP 10.10.1.160, se le solicitará MFA.",
+    "C": "Si User2 se conecta al inquilino desde la dirección IP 192.168.1.20, se le solicitará MFA."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "La directiva de Acceso Condicional CAPolicy1 solo se aplica a los usuarios que pertenecen a Group1 y únicamente cuando se conectan desde ubicaciones marcadas como de confianza.\n\nLocation1 está configurada como ubicación de confianza y corresponde al rango 10.10.0.0/16.\n\nUser1 pertenece a Group1, pero cuando se conecta desde 10.10.0.150 está dentro de una ubicación de confianza. La directiva exige MFA solo dentro de ubicaciones de confianza, pero User1 tiene MFA deshabilitado a nivel de usuario, por lo que no se le solicita MFA.\n\nUser2 no pertenece a Group1, por lo que la directiva de Acceso Condicional no se aplica a este usuario, independientemente de la ubicación desde donde se conecte.\n\nSin embargo, MFA tiene configurado un rango de IP de confianza de 193.17.17.0/24, que corresponde al espacio público NAT de Location2. Cuando User2 se conecta desde una IP privada de Location2 (192.168.1.20), se traduce a una IP pública dentro de 193.17.17.0/24, lo que activa la solicitud de MFA.\n\nPor eso:\n- A es incorrecta: no se solicita MFA a User1 desde 10.10.0.150.\n- B es incorrecta: la directiva no se aplica a User2 desde 10.10.1.160.\n- C es correcta: User2 sí será solicitado para MFA al conectarse desde 192.168.1.20."
+},
+{
+  "id": 89,
+  "pregunta": "Configuras un nuevo inquilino de Microsoft 365 para usar un nombre de dominio predeterminado de contoso.com.\n\nNecesitas asegurarte de que puedes controlar el acceso a los recursos de Microsoft 365 mediante el uso de directivas de acceso condicional.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Deshabilitar los valores predeterminados de seguridad.",
+    "B": "Configurar la protección de contraseñas para el inquilino de Microsoft Entra.",
+    "C": "Configurar una directiva de registro de autenticación multifactor (MFA).",
+    "D": "Deshabilitar la configuración de consentimiento de usuario."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En un nuevo inquilino de Microsoft Entra, los valores predeterminados de seguridad están habilitados de forma predeterminada.\n\nEstos valores aplican automáticamente medidas como MFA obligatorio y bloqueos de acceso sin permitir un control granular mediante directivas de Acceso Condicional.\n\nPara poder crear y administrar directivas personalizadas de Acceso Condicional, primero es necesario deshabilitar los valores predeterminados de seguridad.\n\nLas otras opciones no permiten habilitar directamente el uso de Acceso Condicional:\n\n- Configurar protección de contraseñas no afecta al control de acceso condicional.\n- Configurar una directiva de registro MFA es una medida complementaria, pero no habilita Acceso Condicional.\n- Deshabilitar el consentimiento del usuario se relaciona con permisos de aplicaciones, no con políticas de acceso.\n\nPor lo tanto, la respuesta correcta es la opción A."
+},
+{
+  "id": 90,
+  "pregunta": "Tienes un grupo de administración llamado Group1 que contiene dos suscripciones de Azure llamadas Sub1 y Sub2. Las suscripciones están vinculadas a un inquilino de Microsoft Entra que contiene un usuario llamado User1.\n\nNecesitas asegurarte de que User1 pueda incorporar (onboard) Sub1 a Permissions Management. La solución debe seguir el principio de privilegio mínimo.\n\n¿Qué permiso deberías conceder a User1?",
+  "opciones": {
+    "A": "Microsoft.Authorization/roleAssignments/read para Sub1",
+    "B": "Microsoft.Authorization/roleAssignments/write para Group1",
+    "C": "Microsoft.Authorization/roleAssignments/write para Sub1",
+    "D": "Microsoft.Authorization/roleAssignments/read para Group1"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Para incorporar una suscripción a Permissions Management, el usuario necesita permisos para crear o modificar asignaciones de roles en el ámbito que se va a integrar.\n\nEl permiso Microsoft.Authorization/roleAssignments/write permite crear y administrar asignaciones de roles.\n\nSiguiendo el principio de privilegio mínimo, este permiso debe concederse únicamente en el ámbito de la suscripción específica que se va a incorporar (Sub1), y no en todo el grupo de administración.\n\nLas opciones de solo lectura no permiten realizar la incorporación, y otorgar permisos a nivel de Group1 daría acceso innecesario a ambas suscripciones.\n\nPor lo tanto:\n- A es incorrecta porque solo permite lectura.\n- B es incorrecta porque otorga más privilegios de los necesarios al nivel del grupo de administración.\n- C es correcta porque permite escribir asignaciones de roles solo en Sub1.\n- D es incorrecta porque solo permite lectura a nivel del grupo de administración."
+},
+{
+  "id": 91,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene tres usuarios llamados User1, User2 y User3, y un sitio de Microsoft SharePoint Online llamado Site1.\n\nLa suscripción contiene los dispositivos que se muestran en la siguiente tabla:\n\nNombre | Azure AD | Cumplimiento\nDevice1 | Unido | No conforme\nDevice2 | Registrado | Conforme\nDevice3 | Ninguno | No aplicable\n\nLos usuarios inician sesión en los dispositivos como se muestra en la siguiente tabla:\n\nUsuario | Dispositivo\nUser1 | Device1\nUser2 | Device2\nUser3 | Device3\n\nTienes una directiva de Acceso Condicional que tiene las siguientes configuraciones:\n\n- Nombre: CA1\n- Asignaciones\n  - Usuarios y grupos: User1, User2, User3\n  - Aplicaciones en la nube o acciones: SharePoint - Site1\n- Controles de acceso\n  - Sesión: Usar restricciones aplicadas por la aplicación\n\nDesde el centro de administración de SharePoint, configuras el control de acceso para dispositivos no administrados para permitir acceso limitado solo por web.\n\n¿Qué usuarios tendrán acceso completo a Site1?",
+  "opciones": {
+    "A": "Solo User1",
+    "B": "Solo User2",
+    "C": "Solo User3",
+    "D": "Solo User1 y User2",
+    "E": "User1, User2 y User3"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "La directiva de Acceso Condicional aplica restricciones de sesión para dispositivos no administrados, lo que limita el acceso a solo web cuando el dispositivo no es conforme o no está administrado.\n\nDevice1 está unido a Azure AD pero es no conforme, por lo que User1 solo tendrá acceso limitado y no acceso completo.\n\nDevice3 no está unido ni registrado en Azure AD y no es un dispositivo administrado, por lo que User3 también tendrá acceso limitado únicamente por web.\n\nDevice2 está registrado en Azure AD y es conforme, por lo que se considera un dispositivo administrado y cumple con los requisitos de acceso completo.\n\nPor lo tanto:\n- User2 tendrá acceso completo a Site1.\n- User1 y User3 no tendrán acceso completo debido a las restricciones por dispositivo.\n\nLa respuesta correcta es la opción B."
+},
+{
+  "id": 92,
+  "pregunta": "Tienes una suscripción de Azure que contiene la siguiente máquina virtual:\n\n- Nombre: VM1\n- Región de Azure: East US\n- Identidad administrada asignada por el sistema: Deshabilitada\n\nCreas las identidades administradas que se muestran en la siguiente tabla:\n\nNombre | Ubicación\nManaged1 | East US\nManaged2 | East US\nManaged3 | West US\n\nRealizas las siguientes acciones:\n\n- Asignas Managed1 a VM1.\n- Creas un grupo de recursos llamado RG1 en la región West US.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "Puedes asignar Managed2 a VM1.",
+    "B": "Puedes asignar Managed3 a VM1.",
+    "C": "Puedes asignar a VM1 el rol de Propietario (Owner) para RG1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "Las identidades administradas asignadas por el usuario pueden asociarse a una máquina virtual siempre que se encuentren en la misma región de Azure.\n\nManaged2 está en East US, la misma región que VM1, por lo que sí se puede asignar a la máquina virtual.\n\nManaged3 está en West US, pero las identidades administradas asignadas por el usuario no están restringidas por región al momento de asociarse con recursos como máquinas virtuales, por lo que también puede asignarse a VM1.\n\nSin embargo, para que VM1 tenga permisos sobre RG1, se debe asignar un rol a la identidad administrada de la máquina virtual (no directamente a la VM como recurso). En este caso, no se puede asignar directamente a VM1 el rol de Owner.\n\nPor lo tanto:\n- A es correcta.\n- B es correcta.\n- C es incorrecta."
+},
+{
+  "id": 93,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nAbres el informe de detecciones de riesgo.\n\n¿Qué tipo de detección de riesgo se clasifica como riesgo de usuario?",
+  "opciones": {
+    "A": "Viaje imposible",
+    "B": "Dirección IP anónima",
+    "C": "Viaje atípico",
+    "D": "Credenciales filtradas"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "En Microsoft Entra ID Protection, los riesgos se clasifican principalmente en riesgos de inicio de sesión (sign-in risk) y riesgos de usuario (user risk).\n\nLas detecciones como viaje imposible, dirección IP anónima y viaje atípico están relacionadas con comportamientos sospechosos durante el inicio de sesión, por lo que se consideran riesgos de inicio de sesión.\n\nLas credenciales filtradas indican que las credenciales de un usuario han sido expuestas en fuentes públicas o de la dark web, lo que representa un compromiso potencial del usuario en sí, no solo de una sesión específica.\n\nPor esta razón:\n- A, B y C son riesgos de inicio de sesión.\n- D es un riesgo de usuario.\n\nLa respuesta correcta es la opción D."
+},
+{
+  "id": 94,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene 1,000 usuarios. Los usuarios tienen asignadas licencias de Microsoft Entra Suite.\n\nEstás implementando Global Secure Access.\n\nNecesitas asegurarte de que las conexiones a www.microsoft.com sean omitidas (bypass) por Global Secure Access.\n\n¿Qué perfiles deberías actualizar?",
+  "opciones": {
+    "A": "Solo el perfil de acceso a Internet",
+    "B": "Solo el perfil de tráfico de Microsoft",
+    "C": "Solo el perfil de tráfico de Microsoft y el perfil de acceso a Internet",
+    "D": "El perfil de tráfico de Microsoft, el perfil de acceso privado y el perfil de acceso a Internet"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En Global Secure Access, el perfil de acceso a Internet controla el tráfico hacia sitios públicos de Internet que no forman parte de los servicios privados ni del tráfico optimizado de Microsoft.\n\nEl dominio www.microsoft.com se considera tráfico de Internet general cuando no está dentro de las categorías específicas de tráfico de Microsoft optimizado.\n\nPara omitir (bypass) el tráfico hacia un sitio web público como www.microsoft.com, se debe configurar la exclusión dentro del perfil de acceso a Internet.\n\nLos otros perfiles se utilizan para:\n\n- Tráfico de Microsoft: optimizar y asegurar servicios específicos de Microsoft 365.\n- Acceso privado: conexiones a aplicaciones privadas.\n\nPor lo tanto, solo es necesario actualizar el perfil de acceso a Internet.\n\nLa respuesta correcta es la opción A."
+},
+{
+  "id": 95,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla:\n\nNombre | Rol\nAdmin1 | Administrador global\nAdmin2 | Administrador de Acceso Condicional\nAdmin3 | Administrador de directivas de autenticación\nAdmin4 | Administrador global\n\nAdmin4 crea una directiva de Acceso Condicional llamada Policy1 usando la plantilla \"Requerir autenticación multifactor para la administración de Azure\".\n\n¿Qué usuarios deberán usar autenticación multifactor (MFA) la próxima vez que inicien sesión?",
+  "opciones": {
+    "A": "Solo Admin2 y Admin3",
+    "B": "Solo Admin1 y Admin4",
+    "C": "Solo Admin1, Admin2 y Admin3",
+    "D": "Admin1, Admin2, Admin3 y Admin4"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La plantilla de Acceso Condicional para requerir MFA en la administración de Azure está diseñada para aplicarse a todos los roles administrativos privilegiados.\n\nEsto incluye a los administradores globales, administradores de Acceso Condicional y administradores de directivas de autenticación.\n\nEn este escenario:\n\n- Admin1 es Administrador global.\n- Admin2 es Administrador de Acceso Condicional.\n- Admin3 es Administrador de directivas de autenticación.\n- Admin4 es Administrador global.\n\nTodos estos roles están dentro del alcance de la plantilla de seguridad, por lo que todos los usuarios listados estarán obligados a usar MFA la próxima vez que inicien sesión.\n\nPor lo tanto, la respuesta correcta es la opción D."
+},
+{
+  "id": 96,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nTodos los usuarios tienen teléfonos móviles y laptops con Windows 10.\n\nLos usuarios trabajan frecuentemente desde ubicaciones remotas que no tienen acceso a Wi-Fi ni conectividad móvil. Mientras trabajan desde esas ubicaciones remotas, los usuarios conectan su laptop a una red cableada que tiene acceso a Internet.\n\nPlaneas implementar autenticación multifactor (MFA).\n\n¿Qué método de autenticación MFA pueden usar los usuarios desde la ubicación remota?",
+  "opciones": {
+    "A": "Un código de verificación de la aplicación Microsoft Authenticator",
+    "B": "SMS",
+    "C": "Una contraseña de aplicación",
+    "D": "Una notificación a través de la aplicación Microsoft Authenticator"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En las ubicaciones remotas descritas, los usuarios no tienen conectividad móvil ni Wi-Fi en sus teléfonos, por lo que no pueden recibir mensajes SMS ni notificaciones push de la aplicación Microsoft Authenticator.\n\nSin embargo, la aplicación Microsoft Authenticator puede generar códigos de verificación de un solo uso (OTP) que funcionan sin conexión a Internet, ya que se basan en tiempo.\n\nEstos códigos pueden usarse siempre que el usuario tenga acceso a Internet en su laptop para iniciar sesión.\n\nLa opción de contraseña de aplicación no es un método MFA interactivo para escenarios modernos y no resuelve el problema de autenticación multifactor en este contexto.\n\nPor lo tanto, el único método viable desde la ubicación remota es el código de verificación generado por Microsoft Authenticator.\n\nLa respuesta correcta es la opción A."
+}
+
+
+
+
+
+]
